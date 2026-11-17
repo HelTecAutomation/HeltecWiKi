@@ -46,9 +46,9 @@ The three external sensor interfaces are all based on **I²C**. Refer to the cor
 
 | Interface | Connector | Pinout (Left to Right) |
 | --------- | --------- | ---------------------- |
-| **P5** | **PH1.25-4P** | **GND, VCC, GPIO43, GPIO44** |
-| **P6** | **PH1.25-4P** | **GND, VCC, GPIO41, GPIO40** |
-| **P7** | **PH1.25-4P** | **GND, VCC, GPIO41, GPIO40** |
+| **P5** | **PH2.0-4P** | **GND, VCC, GPIO43, GPIO44** |
+| **P6** | **PH2.0-4P** | **GND, VCC, GPIO41, GPIO40** |
+| **P7** | **PH2.0-4P** | **GND, VCC, GPIO41, GPIO40** |
 
 
 ## Sensor Example

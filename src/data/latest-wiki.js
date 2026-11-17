@@ -1,5 +1,19 @@
-// Auto-generated Wiki data - Last updated: 2026-10-23T07:23:21.621Z
+// Auto-generated Wiki data - Last updated: 2026-11-17T07:01:23.018Z
 export const latestWikiData = [
+  {
+    "id": 33,
+    "title": "WiFi LoRa 32 V4 SAW Filter Guide",
+    "description": "Learn how the SAW filter works, including its frequency selection characteristics and how it helps suppress unwanted signals in the RF receiving chain.",
+    "category": "technical",
+    "date": "2026-11-17",
+    "image": "/news-assets/saw/saw/v4.png",
+    "slug": "/news/saw/saw",
+    "tags": [],
+    "pinned": false,
+    "productCategory": [
+      "LoRa32"
+    ]
+  },
   {
     "id": 31,
     "title": "MeshMesh — MeshCore firmware with an on-device interface for the Heltec V4 and T114",
@@ -248,7 +262,7 @@ export const latestWikiData = [
     ]
   },
   {
-    "id": 34,
+    "id": 35,
     "title": "Tech Guardian for Wildlife in Dinokeng Reserve",
     "description": "New Technology System Helps Protect Wildlife in South Africa’s Dinokeng Reserve",
     "category": "news",
@@ -299,21 +313,6 @@ export const latestWikiData = [
     "pinned": false,
     "productCategory": [
       "LoRa32"
-    ]
-  },
-  {
-    "id": 7,
-    "title": "🌲 SmartLumber: Industrial LoRaWAN Monitoring & Predictive Digital Twin",
-    "description": "Industrial LoRaWAN Monitoring & Predictive Digital Twin",
-    "category": "2025 maker contest",
-    "date": "2025-12-09",
-    "image": "/news-assets/contest-content-template/smartlumber/01.png",
-    "slug": "/news/contest-content-template/smartlumber",
-    "tags": [],
-    "pinned": false,
-    "productCategory": [
-      "LoRaWAN",
-      "RS485"
     ]
   }
 ];

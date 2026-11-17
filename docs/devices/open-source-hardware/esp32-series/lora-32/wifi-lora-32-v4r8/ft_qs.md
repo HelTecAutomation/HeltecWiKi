@@ -167,7 +167,9 @@ The telemetry data may be displayed on different channels depending on the devic
 
 ## Download Offline Map
 
-
+:::warning
+Before use, make sure the SD card is formatted as **exFAT**.
+:::
 
 1.Open the map download tool: https://download.tiles.coalition.space/
 

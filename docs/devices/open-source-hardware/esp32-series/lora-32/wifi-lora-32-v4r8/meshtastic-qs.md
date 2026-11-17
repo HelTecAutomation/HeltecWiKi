@@ -129,6 +129,10 @@ Users can navigate to the last menu tab using the User button to view the sensor
 
 ## Download Offline Map
 
+:::warning
+Before use, make sure the SD card is formatted as **exFAT**.
+:::
+
 
 1.Open the map download tool: https://download.tiles.coalition.space/
 
