@@ -43,4 +43,5 @@ HT-HC01P is a Wi-Fi HaLow module with a mini PCIe interface, operating in the 90
 - [Schematic diagram](https://resource.heltec.cn/download/HT-HR01/Schematic_diagram/HT-HR01_V1_0.PDF)
 - [Related Resources ](https://resource.heltec.cn/download/HT-HC01P)
 - [SDK](https://github.com/MorseMicro)
-
+- [HC01P BCF](https://resource.heltec.cn/download/HT-HC01P/BCF/driver_1_15_3/bcf_HC0P.bin)
+- [HC01P_V2 BCF](https://resource.heltec.cn/download/HT-HC01P_V2/BCF/driver_1_15_3/bcf_HC01P-V2.bin)

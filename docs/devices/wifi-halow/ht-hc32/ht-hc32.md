@@ -42,4 +42,6 @@ ESP-HaLowCamera is a development board with integrated camera, based on the ESP3
 - [Datasheet](https://resource.heltec.cn/download/HT-HC32/Datasheet/HT-HC32.pdf)
 - [Schematic Diagram](https://resource.heltec.cn/download/HT-HC32/Schematic_diagram)
 - [development framework on GitHub](https://github.com/HelTecAutomation/ESP_HaLow)
-
+- [HC33 BCF](https://resource.heltec.cn/download/HT-HC01/BCF/driver_1_15_3/bcf_HC01.bin)
+- [HC33_V2 BCF 3.3V](https://resource.heltec.cn/download/HT-HC01_V2/BCF/driver_1_15_3/3.3Vhttps://resource.heltec.cn/download/HT-HC01_V2/BCF/driver_1_15_3/3.3V)
+- [HC33_V2 BCF 5V](https://resource.heltec.cn/download/HT-HC01_V2/BCF/driver_1_15_3/5V)
