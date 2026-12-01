@@ -53,7 +53,7 @@ The classic WiFi LoRa 32 development board has been upgraded to the all-new V4 v
 ## Product Usage Guide
 
 **The following documentation will help you get started quickly with the product**
-- [Install development environment](/docs/devices/open-source-hardware/esp32-series/esp32-quick-start)
+- [Install development environment](/docs/devices/open-source-hardware/esp32-series/esp32-quick-start?esp32=esp32)
 - [Three Development Platforms](/docs/devices/open-source-hardware/esp32-series/three-platform/)
 - [Applied to LoRaWAN](/docs/devices/open-source-hardware/esp32-series/esp32-quick-start?esp32=lorawan)
 - [Applied to Meshtatic](/docs/devices/open-source-hardware/esp32-series/esp32-quick-start?esp32=meshtastic)

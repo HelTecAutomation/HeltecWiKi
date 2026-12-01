@@ -1,6 +1,6 @@
 ---
 sidebar_position: 3
-title: Radio Core Series
+title: RadioCore Series
 ---
 
 

@@ -74,12 +74,13 @@ In a complete LoRaWAN communication process, a server is essential. A LoRaWAN se
 
 ## Open Source Devices
 
-### Heltec ESP32 Series 
-| Heltec ESP32 Series                                                                 | Feature                                  |
+### ESP32 Series 
+| ESP32 Series                                                                 | Feature                                  |
 | -------------------------------------------------------------------------------- | ---------------------------------------- |
 | [Heltec Capsule Sensor V3](/docs/devices/open-source-hardware/esp32-series/lora-32/capsule-sensor-v3/) | A portable LoRa/LoRaWAN device based on ESP32-S3 and SX1262 |
 | [WiFi LoRa 32 V3](/docs/devices/open-source-hardware/esp32-series/lora-32/wifi-lora-32-v3/)                  | A classic IoT development board          |
-| [WiFi LoRa 32 V4](https://heltec.org/project/wifi-lora-32-v4/)   | A compact ESP32S3 board with Wi-Fi, Bluetooth, and LoRa |
+| [WiFi LoRa 32 V4](/docs/devices/open-source-hardware/esp32-series/lora-32/wifi-lora-32-v4/)   | A compact ESP32S3 board with Wi-Fi, Bluetooth, and LoRa |
+| [WiFi LoRa 32 V4 R8](/docs/devices/open-source-hardware/esp32-series/lora-32/wifi-lora-32-v4_r8_board/)   | A compact ESP32S3 board with Wi-Fi, Bluetooth, and LoRa |
 | [Wireless Paper](/devices/open-source-hardware/esp32-series/lora-32/wireless-paper/)                     | An E-Ink development kit with multiple wireless drive methods |
 | [Wireless Shell V3](/docs/devices/open-source-hardware/esp32-series/lora-32/wireless-shell/)              | Wi-Fi, BLE, and LoRa solutions           |
 | [Wireless Stick Lite V3](/docs/devices/open-source-hardware/esp32-series/lora-32/wireless-stick-lite/)    | A development board for Wi-Fi, Bluetooth and LoRa |
@@ -94,6 +95,7 @@ In a complete LoRaWAN communication process, a server is essential. A LoRaWAN se
 | [Wifi Kit 32](/docs/devices/open-source-hardware/esp32-series/lora-32/wifi-kit-32/) | A highly integrated product based on ESP32 including WiFI and BLE |
 
 ### nRF52840 Series
+
 | nRF52840 Series                                                               | Feature                                  |
 | -------------------------------------------------------------------------------- | ---------------------------------------- |
 | [MeshPocket](/docs/devices/lorawan-application/lora-node-devices/meshpocket/)    | A Qi2 magnetic power bank with Bluetooth, LoRa, and e-ink displa |
@@ -101,8 +103,39 @@ In a complete LoRaWAN communication process, a server is essential. A LoRaWAN se
 | [Mesh Node 5262M](/docs/devices/open-source-hardware/nrf52840-series/mesh-node-5262m/) | A module based on the nRF52840 and SX1262 |
 | [MeshSolar](/docs/devices/open-source-hardware/nrf52840-series/mesh-solar/) | an outdoor solar solution with Bluetooth + LoRa |
 | [MeshTower](/docs/devices/open-source-hardware/nrf52840-series/mesh-tower/) | A solar-powered outdoor communication system built on MeshSolar technology |
+| [Mesh Node T096](/docs/devices/open-source-hardware/nrf52840-series/t096/)  | A low-power LoRa, Bluetooth, and GNSS development board |
+| [Mesh Node T1](/docs/devices/open-source-hardware/nrf52840-series/mesh-node-t1/)  | A low-power LoRa terminal with integrated GNSS, 9-axis IMU, and IP65 protection|
+| [MeshPocket V2](/docs/devices/open-source-hardware/nrf52840-series/meshpocket-v2/)    | A multifunctional power bank integrating LoRa mesh communication, GNSS, and wireless charging |
 
-### CubeCell Series
+## WiFi HaLow Series
+
+| WiFi HaLow                                                                | Feature                                  |
+| -------------------------------------------------------------------------------- | ---------------------------------------- |
+| [HC32 Wi-Fi HaLow Camera](/docs/devices/wifi-halow/ht-hc32/)                  | Dev board with ESP32-S3 + WiFi HaLow module and built-in camera |
+| [Raspberry Pi Wi-Fi HaLow Camera HAT](/docs/devices/wifi-halow/ht-hr01/)       | Pi HAT with Wi-Fi HaLow module and 5MP camera |
+| [Wi-Fi HaLow Dongle 802.11ah](/docs/devices/wifi-halow/ht-hd01/)               | Long-range communicator, can replace Ethernet cables |
+| [HT-H7608 Wi-FI HaLow Router](/docs/devices/wifi-halow/ht-h7608/)              | an innovative WiFi HaLow gateway |
+| [Wi-FI HaLow Module](/docs/devices/wifi-halow/ht-hc01/)                        | A Wi-Fi HaLow module with excellent RF performance |
+| [HC33 Wi-Fi HaLow Camera](/docs/devices/wifi-halow/ht-hc33/)                  | Dev board with ESP32-S3 + WiFi HaLow module and built-in camera |
+
+## RadioCore Series
+
+| RadioCore                                                               | Feature                                  |
+| -------------------------------------------------------------------------------- | ---------------------------------------- |
+| [RC32](/docs/devices/open-source-hardware/radio_core_series/rc32/rac32/)         | Based on the ESP32-S3R8 MCU, featuring Wi-Fi, Bluetooth 5.0, and BLE connectivity |
+| [RC32-62](/docs/devices/open-source-hardware/radio_core_series/rc32/rc3262/)     | A compact IoT development board featuring the ESP32-S3R8 MCU and SX1262 LoRa Module|
+| [RC32-68](/docs/devices/open-source-hardware/radio_core_series/rc32/rc3268/)     | A compact IoT development board featuring the ESP32-S3R8 MCU and HC01 Wi-Fi HaLow Module |
+| [RCC6](/docs/devices/open-source-hardware/radio_core_series/rcc6/racc6/)         | A compact development board based on the ESP32-C6 MCU, featuring 2.4GHz Wi-Fi, Bluetooth 5.0, and BLE connectivity |
+| [RCC6-62](/docs/devices/open-source-hardware/radio_core_series/rcc6/rcc662/)     | A compact IoT development board featuring the ESP32-C6 MCU and SX1262 LoRa Module |
+| [RC52-62](/docs/devices/open-source-hardware/radio_core_series/rc52/rc5262/)     | A compact development board featuring the Nordic nRF52840 MCU and SX1262 LoRa transceiver |
+| [RD-GA01](/docs/devices/open-source-hardware/radio_core_series/expansion/rdga01/)| A portable expansion enclosure for RC32-62 and RC52-62|
+| [RD-GB01](/docs/devices/open-source-hardware/radio_core_series/expansion/rdgb01/)| A portable expansion enclosure for RC32-62 and RC52-62 with a rotary switch and 18650 battery.|
+| [RS-CP01](/docs/devices/open-source-hardware/radio_core_series/expansion/rscp01/)| A handheld expansion enclosure for RC32-68 with an integrated camera and PIR sensor |
+| [RD01](/docs/devices/open-source-hardware/radio_core_series/expansion/rd01/)     | An expansion enclosure based on the RC32, designed primarily for Home Assistant applications |
+| [RDC1](/docs/devices/open-source-hardware/radio_core_series/expansion/rdc1/)     | A compact RadioCore-based node compatible with the RC32-62 and RC52-62|
+
+### CubeCell Series (Discontinued)
+
 | CubeCell Series                                                               | Feature                                  |
 | -------------------------------------------------------------------------------- | ---------------------------------------- |
 | [CubeCell – AB01 Dev-Board (V2)](/docs/devices/open-source-hardware/cubecell-series/htcc_ab01/)       | LoRa development board integrated with MCU |
@@ -113,15 +146,6 @@ In a complete LoRaWAN communication process, a server is essential. A LoRaWAN se
 | [CubeCell GPS-6502 (HTCC-AB02S)](/docs/devices/open-source-hardware/cubecell-series/htcc_ab02s/)         | Dev board with AIR530Z GPS module        |
 
 
-## WiFi HaLow Series
-
-| Heltec WiFi HaLow                                                                | Feature                                  |
-| -------------------------------------------------------------------------------- | ---------------------------------------- |
-| [ESP32 Wi-Fi HaLow Camera](/docs/devices/wifi-halow/ht-hc32/)                  | Dev board with ESP32-S3 + WiFi HaLow module and built-in camera |
-| [Raspberry Pi Wi-Fi HaLow Camera HAT](/docs/devices/wifi-halow/ht-hr01/)       | Pi HAT with Wi-Fi HaLow module and 5MP camera |
-| [Wi-Fi HaLow Dongle 802.11ah](/docs/devices/wifi-halow/ht-hd01/)               | Long-range communicator, can replace Ethernet cables |
-| [HT-H7608 Wi-FI HaLow Router](/docs/devices/wifi-halow/ht-h7608/)              | an innovative WiFi HaLow gateway |
-| [Wi-FI HaLow Module](/docs/devices/wifi-halow/ht-hc01/)                        | A Wi-Fi HaLow module with excellent RF performance |
 
 
 
