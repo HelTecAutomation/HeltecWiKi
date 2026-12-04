@@ -4,12 +4,9 @@ title: BaseUI Interface Guide
 ---
 
 
- 
-
 >- After flashing the Meshtastic firmware, the device automatically restarts and enters the built-in **BaseUI** interface.
->- The BaseUI provides access to device status, messages, GPS information, LoRa configuration, and system settings. The following sections describe the main screens and their functions.
->- For additional configuration options and device management, users can also connect to the Meshtastic mobile app via Bluetooth.
-
+>- BaseUI provides access to device status, messages, GPS information, LoRa settings, and system configuration. **Most device settings can be configured directly through BaseUI without connecting to the Meshtastic mobile app.** However, some advanced settings are only available through the Meshtastic app via Bluetooth.
+>- The following sections introduce the main BaseUI screens and their functions.
 
 **Button Operation:**
 

@@ -13,7 +13,7 @@ import styles from '@site/src/css/styles.module.css';
 Before flashing, prepare the following:
 
 - A **USB data cable** that supports data transfer.
-- A **Heltec WiFi LoRa 32 V4**.
+- A **[WiFi LoRa 32 V4](https://heltec.org/project/wifi-lora-32-v4-r2)**.
 
 ## Flashing Steps
 
@@ -21,7 +21,7 @@ Before flashing, prepare the following:
 
 Connect the WiFi LoRa 32 V4 to your computer using a USB data cable.
 
-Open the [MeshCore Web Flasher](https://flasher.meshcore.io/) to access the firmware flashing interface.
+Open the **[MeshCore Web Flasher](https://flasher.meshcore.io/)** to access the firmware flashing interface.
 
 
 **Step 2: Select the Target Device**

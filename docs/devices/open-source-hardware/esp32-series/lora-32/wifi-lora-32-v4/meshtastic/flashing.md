@@ -10,7 +10,7 @@ title: Flash Firmware
 Before flashing, prepare the following:
 
 - A **USB data cable** that supports data transfer.
-- A **Heltec WiFi LoRa 32 V4**.
+- A **[WiFi LoRa 32 V4](https://heltec.org/project/wifi-lora-32-v4-r2)**.
 
 ## Flashing Steps
 
