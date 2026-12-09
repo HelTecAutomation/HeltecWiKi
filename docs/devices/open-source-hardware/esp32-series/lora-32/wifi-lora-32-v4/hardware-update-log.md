@@ -66,9 +66,9 @@ A SAW filter pad is now reserved in the RX chain. It is not populated by default
   - **U10:** Located before the LNA input stage
   - **U11:** Located after the LNA output stage
 
-- When installing a filter at U10: Remove resistor R32. Populate R37 and R38 with 0 Ω resistors (0402 package).
+- When installing a filter at U10: Remove the existing resistor at **R32** and install a 0 Ω resistor (0402 package) at the same position..
 
-- When installing a filter at U11: Remove resistor R30. Populate R35 and R36 with 0 Ω resistors (0402 package).
+- When installing a filter at U11: Remove the existing resistor at **R30** and install a 0 Ω resistor (0402 package) at the same position..
 
 - Recommended SAW filter models:
 

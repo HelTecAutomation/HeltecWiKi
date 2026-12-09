@@ -1,3 +1,4 @@
+// Auto-generated Wiki data - Last updated: 2026-11-17T07:01:23.018Z
 // Auto-generated Wiki data - Last updated: 2026-12-09T08:16:13.652Z
 export const latestWikiData = [
   {
@@ -13,7 +14,79 @@ export const latestWikiData = [
     "productCategory": []
   },
   {
-    "id": 21,
+    "id": 33,
+    "title": "WiFi LoRa 32 V4 SAW Filter Guide",
+    "description": "Learn how the SAW filter works, including its frequency selection characteristics and how it helps suppress unwanted signals in the RF receiving chain.",
+    "category": "technical",
+    "date": "2026-11-17",
+    "image": "/news-assets/saw/saw/v4.png",
+    "slug": "/news/saw/saw",
+    "tags": [],
+    "pinned": false,
+    "productCategory": [
+      "LoRa32"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "MeshMesh — MeshCore firmware with an on-device interface for the Heltec V4 and T114",
+    "description": "MeshMesh is an open-source firmware for LoRa boards. It runs on the MeshCore network and stays compatible with standard MeshCore nodes, repeaters, room servers and the official MeshCore apps.",
+    "category": "technical",
+    "date": "2026-10-23",
+    "image": "/news-assets/meshmesh/meshmesh/t114-home.png",
+    "slug": "/news/meshmesh/meshmesh",
+    "tags": [],
+    "pinned": false,
+    "productCategory": [
+      "LoRa32 nRF52840"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Heltec Wi-Fi HaLow Enables Smart Farming",
+    "description": "A solar delta trap sent one photo per day from an orchard. On Thursday the 17th, other insects were visible, but no moths of interest; on Friday the 18th, we counted 14 specimens.",
+    "category": "news",
+    "date": "2026-10-23",
+    "image": "/news-assets/heltec-wifi-halow-enables-smart-farming/heltec-wifi-halow-enables-smart-farming/03.png",
+    "slug": "/news/heltec-wifi-halow-enables-smart-farming/heltec-wifi-halow-enables-smart-farming",
+    "tags": [],
+    "pinned": false,
+    "productCategory": [
+      "LoRa32",
+      "nRF",
+      "Wi-Fi Halow"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Heltec v4 Exp Kit Distance Testing with BLackout Comms",
+    "description": "Blackout Comms dev distance tests the new Heltec v4 r8 Exp Kit Touchscreens.",
+    "category": "technical",
+    "date": "2026-10-15",
+    "image": "/news-assets/heltec-v4-range-testing-blackout-comms/heltec-v4-range-testing-blackout-comms/blackout_comms_firmware_heltec_v4_r8.jpg",
+    "slug": "/news/heltec-v4-range-testing-blackout-comms/heltec-v4-range-testing-blackout-comms",
+    "tags": [],
+    "pinned": false,
+    "productCategory": [
+      "LoRa32"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "KoaOS for Heltec V4",
+    "description": "A small Unix-style operating system for the Heltec WiFi LoRa 32 V4.",
+    "category": "technical",
+    "date": "2026-10-14",
+    "image": "/news-assets/koaos-for-heltec-v4-wiki/koaos-for-heltec-v4-wiki/v4.png",
+    "slug": "/news/koaos-for-heltec-v4-wiki/koaos-for-heltec-v4-wiki",
+    "tags": [],
+    "pinned": false,
+    "productCategory": [
+      "LoRa32"
+    ]
+  },
+  {
+    "id": 24,
     "title": "Into the Orchard: Real-World Long-Range Wi-Fi HaLow Testing",
     "description": "However, in large outdoor environments such as orchards and farms, the trade-off between long-range connectivity, low power consumption, and high bandwidth remains a major challenge when deploying wireless monitoring systems.",
     "category": "news",
@@ -79,7 +152,7 @@ export const latestWikiData = [
     ]
   },
   {
-    "id": 23,
+    "id": 27,
     "title": "LNA Guide",
     "description": "Learn about LNA and how to enable or disable it on your device.",
     "category": "technical",
@@ -128,6 +201,7 @@ export const latestWikiData = [
     ]
   },
   {
+    "id": 33,
     "id": 29,
     "title": "Ond’Expo 2026: A Real-World Connection Through Mesh Networking",
     "description": "Before Ond’Expo 2026 officially opened its doors to the public, the venue was already abuzz with intense yet orderly preparations.",
@@ -148,7 +222,7 @@ export const latestWikiData = [
     ]
   },
   {
-    "id": 18,
+    "id": 20,
     "title": "Heltec Wireless Tracker v2 – nRF",
     "description": "What can the Heltec Wireless Tracker v2 be used for ? In situations of disruption (unavailable cellular network, infrastructure overload, loss of coordination), the main problem is not just communication, but knowing the whereabouts of family members, friends, or clans.",
     "category": "news",
@@ -167,7 +241,7 @@ export const latestWikiData = [
     ]
   },
   {
-    "id": 19,
+    "id": 21,
     "title": "Heltec Wraps Up SCALE 2026",
     "description": "Heltec, a global leading enterprise specializing in IoT and smart hardware, today announced the successful conclusion of its participation in the Southern California Linux Expo (SCALE)",
     "category": "news",
@@ -186,7 +260,7 @@ export const latestWikiData = [
     ]
   },
   {
-    "id": 17,
+    "id": 19,
     "title": "Heltec WiFi LoRa 32 Expansion Kit",
     "description": "Test result and conclusion of Heltec WiFi LoRa 32 Expansion Kit",
     "category": "technical",
@@ -202,6 +276,8 @@ export const latestWikiData = [
     ]
   },
   {
+    "id": 35,
+    "id": 35,
     "id": 31,
     "title": "Tech Guardian for Wildlife in Dinokeng Reserve",
     "description": "New Technology System Helps Protect Wildlife in South Africa’s Dinokeng Reserve",
@@ -214,7 +290,7 @@ export const latestWikiData = [
     "productCategory": []
   },
   {
-    "id": 15,
+    "id": 16,
     "title": "Heltec V4 Test Result",
     "description": "We are assessing the Heltec LoRa 32 V4's performance and real-world application in Meshtastic networks.",
     "category": "technical",
@@ -242,7 +318,7 @@ export const latestWikiData = [
     "productCategory": []
   },
   {
-    "id": 22,
+    "id": 26,
     "title": "LoRa Gate PCB – WLED-Powered LED Gates with Heltec HT-CT62",
     "description": "The LoRa Gate PCB is a custom controller board for wireless, battery-powered LED gates, built around the Heltec HT-CT62 module (ESP32-C3 + SX1262 LoRa). It is designed for applications where multiple LED “nodes” need to be controlled reliably over long distances with minimal wiring – for example **FPV race start/finish gates**, illuminated track elements, or interactive light installations.",
     "category": "2025 maker contest",

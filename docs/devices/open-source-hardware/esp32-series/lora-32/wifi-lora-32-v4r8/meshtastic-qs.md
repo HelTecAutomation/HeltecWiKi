@@ -85,6 +85,25 @@ BaseUI is a simple and power-efficient interface. In this interface, touchscreen
 
 `Long press System` → `Reboot/Shutdown` → `Switch to MUI` → `Select Yes`
 
+---
+
+
+## Buzzer Volume Settings
+
+The **WiFi LoRa 32 Expansion Kit V2** features a built-in buzzer. The buzzer volume can be adjusted using two DIP switches located inside the device. Remove the back cover to access the switches.
+
+The two DIP switches provide four buzzer volume settings:
+
+| Buzzer Volume Level | Switch 1 (ON / 1) | Switch 2 (EK / 2) |
+|---|---|---|
+| Off | ON | EK |
+| Volume Level 1 | 1 | EK |
+| Volume Level 2 | ON | 2 |
+| Volume Level 3 | 1 | 2 |
+
+
+
+<img src={require('./img/mesh/buzzer.png').default} style={{width: '400px'}} />
 
 ---
 
@@ -128,6 +147,10 @@ Users can navigate to the last menu tab using the User button to view the sensor
 ---
 
 ## Download Offline Map
+
+:::warning
+Before use, make sure the SD card is formatted as **exFAT**.
+:::
 
 
 1.Open the map download tool: https://download.tiles.coalition.space/

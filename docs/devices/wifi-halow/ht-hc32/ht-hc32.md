@@ -13,12 +13,6 @@ import styles from '@site/src/css/styles.module.css';
 
 ESP-HaLowCamera is a development board with integrated camera, based on the ESP32-S3 MCU and Wi-Fi HaLow module. It is designed for long-range, high-speed wireless communication. With support for transmission distances of over 1 km and speeds of up to 32 Mbps, it is ideal for IoT applications that require reliable, high-performance connectivity.
 
-{<div className={styles.btnContainer}>
-  <a href="https://heltec.org/project/ht-hc32/" className={styles.btnLink1}>
-    Product Page
-  </a>
-</div>}
-
 
 ## Product characteristics
 
@@ -42,4 +36,8 @@ ESP-HaLowCamera is a development board with integrated camera, based on the ESP3
 - [Datasheet](https://resource.heltec.cn/download/HT-HC32/Datasheet/HT-HC32.pdf)
 - [Schematic Diagram](https://resource.heltec.cn/download/HT-HC32/Schematic_diagram)
 - [development framework on GitHub](https://github.com/HelTecAutomation/ESP_HaLow)
+- [HC33 BCF](https://resource.heltec.cn/download/HT-HC01/BCF/driver_1_15_3/bcf_HC01.bin)
+- [HC33_V2 BCF 3.3V](https://resource.heltec.cn/download/HT-HC01_V2/BCF/driver_1_15_3/3.3V)
+- [HC33_V2 BCF 5V](https://resource.heltec.cn/download/HT-HC01_V2/BCF/driver_1_15_3/5V)
+
 

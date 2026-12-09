@@ -1,4 +1,24 @@
 {
+  "/news/saw/saw": {
+    "pinned": false,
+    "date": "2026-11-17"
+  },
+  "/news/meshmesh/meshmesh": {
+    "pinned": false,
+    "date": "2026-10-23"
+  },
+  "/news/heltec-wifi-halow-enables-smart-farming/heltec-wifi-halow-enables-smart-farming": {
+    "pinned": false,
+    "date": "2026-10-23"
+  },
+  "/news/heltec-v4-range-testing-blackout-comms/heltec-v4-range-testing-blackout-comms": {
+    "pinned": false,
+    "date": "2026-10-15"
+  },
+  "/news/koaos-for-heltec-v4-wiki/koaos-for-heltec-v4-wiki": {
+    "pinned": false,
+    "date": "2026-10-14"
+  },
   "/news/make-something-merry-with-heltec/make-something-merry-with-heltec": {
     "pinned": false,
     "date": "2026-12-10"

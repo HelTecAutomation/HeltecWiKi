@@ -24,6 +24,9 @@ title: OTA Upgrade Procedure
 Ensure network and power stability during firmware upgrade.
 :::
 
+---
+
+
 ## Firmware Version Update 
 
 HT-H7608 Firmware Version **2.6.6-20250605** update:
@@ -41,3 +44,12 @@ HT-H7608 Firmware Version **2.8.5-20250924** update:
 
   Latest Firmware: [Download Firmware v2.8.5](https://resource.heltec.cn/download/HT-H7608_V2/firmware/openwrt-2.8.5-20260420-heltec-ht-h7608-v2-squashfs-sysupgrade.bin)
 
+HT-H7608 Firmware Version **2.6.6-20260117** update:
+
+- Changed the default frequency to the center frequency.
+- Fixed an issue where the Apply and Save options were missing from the password change page in the Web interface.
+
+HT-H7608 Firmware Version **2.8.5-20260420** update:
+
+- Added Easy Mesh functionality.
+- Disabled Dynamic Channel Selection (DCS) by default.
