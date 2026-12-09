@@ -1,5 +1,17 @@
-// Auto-generated Wiki data - Last updated: 2026-09-09T01:46:28.949Z
+// Auto-generated Wiki data - Last updated: 2026-12-09T08:16:13.652Z
 export const latestWikiData = [
+  {
+    "id": 26,
+    "title": "Make Something Merry with Heltec",
+    "description": "To everyone who’s built with Heltec, shared a project, or sent us feedback this year:Thank you. ",
+    "category": "news",
+    "date": "2026-12-10",
+    "image": "/news-assets/make-something-merry-with-heltec/make-something-merry-with-heltec/1.png",
+    "slug": "/news/make-something-merry-with-heltec/make-something-merry-with-heltec",
+    "tags": [],
+    "pinned": false,
+    "productCategory": []
+  },
   {
     "id": 21,
     "title": "Into the Orchard: Real-World Long-Range Wi-Fi HaLow Testing",
@@ -116,7 +128,7 @@ export const latestWikiData = [
     ]
   },
   {
-    "id": 28,
+    "id": 29,
     "title": "Ond’Expo 2026: A Real-World Connection Through Mesh Networking",
     "description": "Before Ond’Expo 2026 officially opened its doors to the public, the venue was already abuzz with intense yet orderly preparations.",
     "category": "news",
@@ -190,7 +202,7 @@ export const latestWikiData = [
     ]
   },
   {
-    "id": 30,
+    "id": 31,
     "title": "Tech Guardian for Wildlife in Dinokeng Reserve",
     "description": "New Technology System Helps Protect Wildlife in South Africa’s Dinokeng Reserve",
     "category": "news",
@@ -259,7 +271,7 @@ export const latestWikiData = [
     ]
   },
   {
-    "id": 27,
+    "id": 28,
     "title": "Maker Contest: Measure Your Living Environment",
     "description": "Contest Entry for the 2025 Heltec Maker Contest",
     "category": "2025 maker contest",
@@ -302,18 +314,6 @@ export const latestWikiData = [
       "nRF",
       "Meshtastic"
     ]
-  },
-  {
-    "id": 29,
-    "title": "Shipping and warehouse policy",
-    "description": "This Shipping & Delivery Policy outlines our methods, delivery times, and important terms regarding your orders.",
-    "category": "template",
-    "date": "2025-11-28",
-    "image": "/news-assets/shipping-and--warehouse-policy/shipping-and-warehouse-policy/parcel1.jpg",
-    "slug": "/news/shipping-and--warehouse-policy/shipping-and-warehouse-policy",
-    "tags": [],
-    "pinned": false,
-    "productCategory": []
   }
 ];
 
