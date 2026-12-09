@@ -131,6 +131,7 @@ const DIR_NAME_MAP = {
   'devices/lorawan-application/lora-node-devices/hri-485x-rs-485/hri-4851': 'LoRa Wireless Converter',
   'devices/lorawan-application/lora-node-devices/hri-485x-rs-485/hri-4851-lorawan': 'LoRaWAN Wireless Converter',
   'devices/lorawan-application/lora-node-devices/hri-485x-rs-485/hri-4852': 'LoRa Wireless Converter',
+  'devices/lorawan-application/lora-node-devices/t113': 'Sufficient IoT Hub ',
   'devices/lorawan-application/lora-node-devices/hri-485x-rs-485/hri-4853': 'TCP/UDP/MQTT Converter (Discontinued)',
   'devices/lorawan-application/lora-node-devices/hri-3621': 'Sensor Hub (Phaseout)',
   'devices/lorawan-application/lora-node-devices/hri-3622': 'Sensor Hub Bus Transformer (Phaseout)',
