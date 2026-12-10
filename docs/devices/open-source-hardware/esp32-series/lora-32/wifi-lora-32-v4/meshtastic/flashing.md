@@ -3,7 +3,8 @@ sidebar_position: 1
 title: Flash Firmware
 ---
 
-
+>This guide explains how to flash Meshtastic firmware onto your device.
+>We recommend using the **Meshtastic Web Flasher** for firmware flashing. If the Web Flasher fails, you can use **[ESPTool](/docs/devices/open-source-hardware/esp32-series/esp32-quick-start)** as an alternative flashing tool.
 
 ## Preparation
 

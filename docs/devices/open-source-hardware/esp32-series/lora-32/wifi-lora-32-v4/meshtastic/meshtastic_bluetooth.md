@@ -3,8 +3,7 @@ sidebar_position: 2
 title: Bluetooth Connection
 ---
 
-
-# Connect to the Meshtastic App via Bluetooth
+>This guide explains how to connect your device to the **Meshtastic App** via Bluetooth for device configuration and management.
 
 ### Install the Meshtastic App
 

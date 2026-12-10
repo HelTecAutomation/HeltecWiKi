@@ -20,7 +20,7 @@ import DocCard from '@theme/DocCard';
   allowfullscreen
 ></iframe>
 
-The **Meshtower V2 series** is available in two power variants to support different wireless communication requirements. The **Meshtower V2** is the standard-power version with a maximum RF output power of **21 ±1 dBm**, while the **Meshtower V2H** is the high-power version with a maximum RF output power of **28 ±1 dBm**, providing enhanced wireless coverage and improved long-range communication performance in more demanding deployment environments.
+The **Meshtower V2 series** is available in two power variants to support different wireless communication requirements. The **Meshtower V2** is the standard-power version with a maximum RF output power of **21 ±1 dBm**, while the **Meshtower V2H** is the high-power version with a maximum RF output power of **30 ±1 dBm**, providing enhanced wireless coverage and improved long-range communication performance in more demanding deployment environments.
 
 {<div className={styles.btnContainer}>
   <a href="https://heltec.org/project/meshtower/" className={styles.btnLink1}>

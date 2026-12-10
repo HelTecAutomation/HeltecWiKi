@@ -8,9 +8,7 @@ import styles from '@site/src/css/styles.module.css';
 
 # WiFi LoRa 32 V4
 
-<div style={{ textAlign: 'center' }}>
-  ![](img/v4.jpg)
-</div>
+<img src={require('./img/v4.jpg').default} style={{width: '600px', margin: '0 auto', display: 'block'}} />
 
 The classic WiFi LoRa 32 development board has been upgraded to the all-new V4 version. While retaining the advantages of previous editions, it features comprehensive improvements in craftsmanship and enhanced performance.
 

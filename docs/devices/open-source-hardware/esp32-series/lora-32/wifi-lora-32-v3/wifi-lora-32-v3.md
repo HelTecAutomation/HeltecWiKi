@@ -11,10 +11,8 @@ import styles from '@site/src/css/styles.module.css';
 import DocCard from '@theme/DocCard';
 
 
-<div style={{ textAlign: 'center' }}>
-  <img src="https://heltec.org/wp-content/uploads/2023/09/LoRa-32-v3.jpg" alt="示意图" width="600" />
-</div>
 
+<img src={require('./img/v3.png').default} style={{width: '500px', margin: '0 auto', display: 'block'}} />
 
 WiFi LoRa 32 is a compact and versatile IoT development board from Heltec Automation™, combining the power of ESP32-S3 and SX1262 to deliver Wi-Fi, Bluetooth Low Energy, and LoRa connectivity in one device. It also integrates a Li-Po battery management system and a 0.96" OLED display for enhanced functionality.
 

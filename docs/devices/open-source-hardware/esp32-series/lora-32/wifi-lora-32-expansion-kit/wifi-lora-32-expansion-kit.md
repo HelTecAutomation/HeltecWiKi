@@ -7,15 +7,14 @@ import styles from '@site/src/css/styles.module.css';
 
 # WiFi LoRa 32 Expansion Kit
 
-<div style={{ textAlign: 'center' }}>
-  ![](img/V4-components.png)
-</div>
+
+<img src={require('./img/V4-components.png').default} style={{width: '600px', margin: '0 auto', display: 'block'}} />
 
 The [WiFi LoRa 32 Expansion Kit](https://heltec.org/project/wifi-lora-32-v4-expansion-housing/) is a comprehensive set specifically designed for the WiFi LoRa 32 series, including protective cases, expansion carrier boards, sensor modules, and more. You can view 3D models and customize product parameters on the [MQB platform](https://mqb.heltec.org/) to assemble a kit that meets your needs.
 
 ## PinMap
 
-![](img/pinmap.png)
+<img src={require('./img/pinmap.png').default} style={{width: '600px', margin: '0 auto', display: 'block'}} />
 
 ## Important Resources
 - [Datasheet](https://resource.heltec.cn/download/WiFi_LoRa_32_Expansion_Kit/WiFi_LoRa_32_Expansion_Kit_Datasheet_20251104141049.pdf)
