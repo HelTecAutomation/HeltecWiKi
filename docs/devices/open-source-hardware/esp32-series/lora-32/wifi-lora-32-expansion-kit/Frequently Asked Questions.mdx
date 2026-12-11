@@ -1,0 +1,29 @@
+---
+sidebar_position: 5
+title: Frequently Asked Questions
+---
+
+## Touchscreen Firmware Update
+
+We recommend updating the touchscreen firmware to the latest version to ensure optimal performance and compatibility.
+
+**Step 1: Flash the Firmware**
+
+Use **[esptool](/docs/devices/open-source-hardware/esp32-series/esp32-quick-start)** to flash the **[latest touchscreen firmware](https://resource.heltec.cn/download/WiFi_LoRa_32_Expansion_Kit/Touchscreen_Firmware_Update/firmwareUpdateTFTV5_V4_merged_0x0.bin)** onto the device.
+
+**Step 2: Wait for the Flashing Process to Complete**
+
+:::tip
+The firmware flashing process may take some time. Please wait until the flashing process is complete.
+:::
+
+**Step 3: Restart the Device and Wait for the Update**
+
+:::warning
+- After flashing the firmware, the screen normally remains off. Press the RST button once to wake up the screen. 
+- Once the screen turns on, the firmware update process begins. Do not disconnect the power or press the RST button again during the update. Wait until the Compare indicator reaches 100%, indicating that the firmware update has completed successfully.
+:::
+
+After the update is completed successfully, the screen will display as shown below.
+
+<img src={require('./img/v4k.jpg').default} style={{width: '300px'}} />

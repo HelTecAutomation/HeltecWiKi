@@ -11,10 +11,7 @@ import DocCard from '@theme/DocCard';
 
 # Wireless Tracker V2
 
-<div style={{ textAlign: 'center' }}>
-  ![](img/1.jpg)
-</div>
-
+<img src={require('./img/1.jpg').default} style={{width: '600px', margin: '0 auto', display: 'block'}} />
 
 Wireless Tracker V2 integrates the Semtech SX1262 LoRa transceiver and UC6580 GNSS module on the high-performance ESP32-S3FN8 platform, delivering reliable long-range communication and precise positioning in a compact, developer-friendly design. With upgraded 28 ±1 dBm TX power and optimized RF architecture, it provides extended range, stronger penetration, and enhanced system stability for demanding tracking applications.
 

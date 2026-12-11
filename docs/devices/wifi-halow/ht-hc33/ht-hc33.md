@@ -40,7 +40,7 @@ ESP-HaLowCamera is a development board with integrated camera, based on the ESP3
 |MCU     |	   		ESP32-S3R8            |
 |Serial port chip  |     		CP2102           |
 |HaLow Standard     |   	IEEE 802.11ah           |
-|Power Supply    | 			5V@USB, 2.7~4.2V@battery     |
+|Power Supply    | 			5V@USB, 3.4~4.2V@battery     |
 |Operating temperature         |  		-40 ~ +85℃|
 |Dimensions       |   60.00 * 33.50 * 7.10mm |
 

@@ -12,7 +12,9 @@ import styles from '@site/src/css/styles.module.css';
 After removing the casing, you can install the battery. Battery type:
 **18650 flat-top lithium battery**. Be careful not to reverse the positive and negative terminals.
 
-![](img/2.png)
+
+<img src={require('./img/2.png').default} style={{width: '500px', margin: '0 auto', display: 'block'}} />
+
 
 ## Power On/Off
 Press and hold the Power button for 3 seconds to turn the device on or off.

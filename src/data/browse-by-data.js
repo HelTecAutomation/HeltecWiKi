@@ -18,9 +18,9 @@ export const browseByData = [
         title: "LoRa Node Devices",
       },
       {
-        path: "/docs/devices/lorawan-application/lora-node-devices/hri-3632/",
-        image: "img/main-img/wireless_aggregator.png",
-        title: "Wireless Aggregator",
+        path: "/docs/devices/lorawan-application/lorawan-ns/",
+        image: "img/main-img/5.png",
+        title: "LoRaWAN NS",
         
      
       },
@@ -38,25 +38,26 @@ export const browseByData = [
     moreLink: "/docs/devices/open-source-hardware/",
     docList: [
        {
-        path: "/docs/devices/open-source-hardware/esp32-series/esp32-quick-start",
+        path: "/docs/devices/open-source-hardware/esp32-series/",
         image: "img/main-img/v4.png",
-        title: "Heltec ESP32 Series Quick Start",
+        title: "Heltec ESP32 Series",
       },
       {
-        path: "/docs/devices/open-source-hardware/nrf52840-series/meshpocket/",
+        path: "/docs/devices/open-source-hardware/nrf52840-series/",
         image: "img/main-img/meshpocket.jpg",
-        title: "Heltec nRF52840 Series Quick Start",
+        title: "Heltec nRF52840 Series",
       },
       {
-        path: "/docs/devices/open-source-hardware/cubecell-series/cubecell-quick-start",
+        path: "/docs/devices/open-source-hardware/radio_core_series/",
+        image: "img/main-img/post.png",
+        title: "RadioCore Series",
+      },
+      {
+        path: "/docs/devices/open-source-hardware/cubecell-series/",
         image: "img/main-img/cubecell_family.jpg",
-        title: "Heltec CubeCell Series Quick Start",
+        title: "Heltec CubeCell Series",
       },
-      {
-        path: "/docs/devices/open-source-hardware/esp32-series/wireless_boot",
-        image: "img/main-img/capsule.png",
-        title: "Heltec WirelessBoot System",
-      },
+      
     
     ],
   },
@@ -101,14 +102,14 @@ export const browseByData = [
         title: "LoRa Communication Protocol Deep Dive",
       },
       {
-        path: "/docs/devices/open-source-hardware/nrf52840-series/nrf52840-series-quick-start",
+        path: "/docs/devices/open-source-hardware/esp32-series/esp32-quick-start?esp32=meshtastic",
         image: "img/main-img/meshtastic.png",
         title: "WiFi Mesh Network Construction",
       },
       {
-        path: "https://flash.nmiot.net:3333/",
-        image: "img/main-img/meshsolar_confige.png",
-        title: "MeshSolar WebSerial Tool",
+        path: "/docs/devices/wifi-halow/",
+        image: "img/main-img/wh.png",
+        title: "Wi-Fi HaLow",
       },
       {
         path: "/docs/platforms",

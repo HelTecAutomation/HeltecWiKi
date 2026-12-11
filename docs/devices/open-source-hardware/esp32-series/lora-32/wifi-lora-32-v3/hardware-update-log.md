@@ -12,7 +12,9 @@ title: Hardware Update Log
   - [868~915 Version](http://resource.heltec.cn/download/WiFi_LoRa_32/V1/WIFI_LoRa_32(868-915version)Schematic_diagram.PDF)
 
 ## V2
-![](img/hardware_update_log/02.png)
+
+<img src={require('./img/hardware_update_log/02.png').default} style={{width: '500px'}} />
+
 - 2018-9-15 public sale
 - 4MB (32M-bits) FLASH upgrade to 8MB (64M-bits) FLASH;
 - Use 40MHz HSE (V1 use 26MHz);
@@ -33,7 +35,8 @@ title: Hardware Update Log
 
 ## V2.1
 
-![](img/hardware_update_log/03.png)
+
+<img src={require('./img/hardware_update_log/03.png').default} style={{width: '500px'}} />
 
 - 2019-6-15  public sale
 - Change the RF switch from PE4259 to UPG2179, and change the RF part to the official recommended value;
@@ -45,7 +48,8 @@ title: Hardware Update Log
 
 ## V3
 
-![](img/hardware_update_log/04.png)
+<img src={require('./img/hardware_update_log/04.png').default} style={{width: '500px'}} />
+
 - 2022-09-15  public sale
 - MCU is changed from ESP32-D0WDQ6 to ESP32-S3FN8. Specific differences of MCU are shown in：[https://products.espressif.com/#/product-comparison](https://products.espressif.com/#/product-comparison).
 - USB interface changed from Micro USB to Type-C.

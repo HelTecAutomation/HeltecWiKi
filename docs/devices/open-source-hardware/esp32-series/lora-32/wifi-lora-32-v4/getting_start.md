@@ -1,6 +1,6 @@
 ---
 sidebar_position: 1
-title: Getting Start
+title: Quick Start
 ---
 
 import styles from '@site/src/css/styles.module.css';
