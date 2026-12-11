@@ -7,7 +7,7 @@ date: "2026-12-10"
 image: "img/1.png"
 ---
 
-![](img/1.png)
+![](img/1.png)                 
 
 To everyone who’s built with Heltec: **thank you.** Your ideas and experiences help us make better hardware, and we’re glad to be part of what you create.
 

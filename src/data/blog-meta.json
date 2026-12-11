@@ -1,7 +1,23 @@
 {
+  "/news/building-community-off-grid-communication-networks-after-wildfires-and-snowstorms/building-community-off-grid-communication-networks-after-wildfires-and-snowstorms": {
+    "pinned": false,
+    "date": "2026-12-11"
+  },
+  "/news/make-something-merry-with-heltec/make-something-merry-with-heltec": {
+    "pinned": false,
+    "date": "2026-12-10"
+  },
   "/news/saw/saw": {
     "pinned": false,
     "date": "2026-11-17"
+  },
+  "/news/how-far-can-heltec-wifi-lora-32-v4-reach-r2-vs-r8-tested-in-the-real-world/how-far-can-heltec-wifi-lora-32-v4-reach-r2-vs-r8-tested-in-the-real-world": {
+    "pinned": false,
+    "date": "2026-10-26"
+  },
+  "/news/oshi-mesh-on-heltec-nodes/oshi-mesh-on-heltec-nodes": {
+    "pinned": false,
+    "date": "2026-10-24"
   },
   "/news/meshmesh/meshmesh": {
     "pinned": false,
@@ -18,10 +34,6 @@
   "/news/koaos-for-heltec-v4-wiki/koaos-for-heltec-v4-wiki": {
     "pinned": false,
     "date": "2026-10-14"
-  },
-  "/news/make-something-merry-with-heltec/make-something-merry-with-heltec": {
-    "pinned": false,
-    "date": "2026-12-10"
   },
   "/news/into-the-orchard-real-world-long-range-wi‑fi‑halow-testing/into-the-orchard-real-world-long-range-wi‑fi‑halow-testing": {
     "pinned": false,
