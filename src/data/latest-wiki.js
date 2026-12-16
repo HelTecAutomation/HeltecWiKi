@@ -1,5 +1,21 @@
-// Auto-generated Wiki data - Last updated: 2026-12-11T06:58:47.964Z
+// Auto-generated Wiki data - Last updated: 2026-12-16T06:32:09.528Z
 export const latestWikiData = [
+  {
+    "id": 13,
+    "title": "From LoRa Nodes to a Live Map: A Volunteer Firefighter’s Network-Building Story",
+    "description": "Today, we’d like to share the story of a user in France who has been building a mesh network. Olivier Parriaux uses Heltec devices to set up LoRa nodes in the mountains. ",
+    "category": "news",
+    "date": "2026-12-16",
+    "image": "/news-assets/from-lora-nodes-to-a-live-map-a-volunteer-firefighter-s-network-building-story/from-lora-nodes-to-a-live-map-a-volunteer-firefighter-s-network-building-story/01.jpg",
+    "slug": "/news/from-lora-nodes-to-a-live-map-a-volunteer-firefighter-s-network-building-story/from-lora-nodes-to-a-live-map-a-volunteer-firefighter-s-network-building-story",
+    "tags": [],
+    "pinned": false,
+    "productCategory": [
+      "LoRa32",
+      "Meshtastic",
+      "Meshcore"
+    ]
+  },
   {
     "id": 5,
     "title": "After Wildfires and Snowstorms, They're Building an Off-Grid Communication Network for Their Communities",
@@ -15,7 +31,7 @@ export const latestWikiData = [
     "productCategory": []
   },
   {
-    "id": 31,
+    "id": 32,
     "title": "Make Something Merry with Heltec",
     "description": "To everyone who’s built with Heltec, shared a project, or sent us feedback this year:Thank you. ",
     "category": "news",
@@ -27,7 +43,7 @@ export const latestWikiData = [
     "productCategory": []
   },
   {
-    "id": 37,
+    "id": 38,
     "title": "SAW Filter for WiFi LoRa 32 V4 Signal Reception",
     "description": "Learn how the SAW filter works, including its frequency selection characteristics and how it helps suppress unwanted signals in the RF receiving chain.",
     "category": "technical",
@@ -41,7 +57,7 @@ export const latestWikiData = [
     ]
   },
   {
-    "id": 23,
+    "id": 24,
     "title": "How Far Can Heltec WiFi LoRa 32 V4 Reach? R2 vs R8 Tested in the Real World",
     "description": "A 2.5 km field test in Singapore explores signal strength, real-world obstacles, and communication reliability between the R2 and R8 variants.",
     "category": "technical",
@@ -56,7 +72,7 @@ export const latestWikiData = [
     ]
   },
   {
-    "id": 36,
+    "id": 37,
     "title": "OSHI on Heltec Nodes: Flashing, and 2,000 Bytes Over a V4-to-T114 Link",
     "description": "How we flash Heltec nodes for OSHI, an offline messenger that uses a LoRa node as its radio, and what the direct link between a WiFi LoRa 32 V4 R8 and a Mesh Node T114 measured.",
     "category": "technical",
@@ -71,7 +87,7 @@ export const latestWikiData = [
     ]
   },
   {
-    "id": 34,
+    "id": 35,
     "title": "MeshMesh — MeshCore firmware with an on-device interface for the Heltec V4 and T114",
     "description": "MeshMesh is an open-source firmware for LoRa boards. It runs on the MeshCore network and stays compatible with standard MeshCore nodes, repeaters, room servers and the official MeshCore apps.",
     "category": "technical",
@@ -85,7 +101,7 @@ export const latestWikiData = [
     ]
   },
   {
-    "id": 19,
+    "id": 20,
     "title": "Heltec Wi-Fi HaLow Enables Smart Farming",
     "description": "A solar delta trap sent one photo per day from an orchard. On Thursday the 17th, other insects were visible, but no moths of interest; on Friday the 18th, we counted 14 specimens.",
     "category": "news",
@@ -101,7 +117,7 @@ export const latestWikiData = [
     ]
   },
   {
-    "id": 16,
+    "id": 17,
     "title": "Heltec v4 Exp Kit Distance Testing with BLackout Comms",
     "description": "Blackout Comms dev distance tests the new Heltec v4 r8 Exp Kit Touchscreens.",
     "category": "technical",
@@ -115,7 +131,7 @@ export const latestWikiData = [
     ]
   },
   {
-    "id": 26,
+    "id": 27,
     "title": "KoaOS for Heltec V4",
     "description": "A small Unix-style operating system for the Heltec WiFi LoRa 32 V4.",
     "category": "technical",
@@ -129,7 +145,7 @@ export const latestWikiData = [
     ]
   },
   {
-    "id": 25,
+    "id": 26,
     "title": "Into the Orchard: Real-World Long-Range Wi-Fi HaLow Testing",
     "description": "However, in large outdoor environments such as orchards and farms, the trade-off between long-range connectivity, low power consumption, and high bandwidth remains a major challenge when deploying wireless monitoring systems.",
     "category": "news",
@@ -148,7 +164,7 @@ export const latestWikiData = [
     ]
   },
   {
-    "id": 15,
+    "id": 16,
     "title": "Heltec V3 & V4 Mountain Field Test: LoRa Mesh Performance in Real Terrain",
     "description": "Recently, Daniel put Heltec V3 and V4 devices through real-world tests in the challenging mountain terrain of central Italy.",
     "category": "technical",
@@ -195,7 +211,7 @@ export const latestWikiData = [
     ]
   },
   {
-    "id": 28,
+    "id": 29,
     "title": "LNA Guide",
     "description": "Learn about LNA and how to enable or disable it on your device.",
     "category": "technical",
@@ -227,7 +243,7 @@ export const latestWikiData = [
     ]
   },
   {
-    "id": 14,
+    "id": 15,
     "title": "Heltec Supports MeshCore Community Meetup in the Netherlands",
     "description": "where local radio, LoRa, and mesh-networking enthusiasts gathered to exchange knowledge, test hardware, and discuss the future of decentralized communication networks.",
     "category": "news",
@@ -244,7 +260,7 @@ export const latestWikiData = [
     ]
   },
   {
-    "id": 35,
+    "id": 36,
     "title": "Ond’Expo 2026: A Real-World Connection Through Mesh Networking",
     "description": "Before Ond’Expo 2026 officially opened its doors to the public, the venue was already abuzz with intense yet orderly preparations.",
     "category": "news",
@@ -264,7 +280,7 @@ export const latestWikiData = [
     ]
   },
   {
-    "id": 21,
+    "id": 22,
     "title": "Heltec Wireless Tracker v2 – nRF",
     "description": "What can the Heltec Wireless Tracker v2 be used for ? In situations of disruption (unavailable cellular network, infrastructure overload, loss of coordination), the main problem is not just communication, but knowing the whereabouts of family members, friends, or clans.",
     "category": "news",
@@ -283,7 +299,7 @@ export const latestWikiData = [
     ]
   },
   {
-    "id": 22,
+    "id": 23,
     "title": "Heltec Wraps Up SCALE 2026",
     "description": "Heltec, a global leading enterprise specializing in IoT and smart hardware, today announced the successful conclusion of its participation in the Southern California Linux Expo (SCALE)",
     "category": "news",
@@ -299,22 +315,6 @@ export const latestWikiData = [
     "pinned": false,
     "productCategory": [
       "Lora"
-    ]
-  },
-  {
-    "id": 20,
-    "title": "Heltec WiFi LoRa 32 Expansion Kit",
-    "description": "Test result and conclusion of Heltec WiFi LoRa 32 Expansion Kit",
-    "category": "technical",
-    "date": "2026-03-03",
-    "image": "/news-assets/heltec-wifi-lora-32-expansion-kit/heltec-wifi-lora-32-expansion-kit/03.png",
-    "slug": "/news/heltec-wifi-lora-32-expansion-kit/heltec-wifi-lora-32-expansion-kit",
-    "tags": [],
-    "pinned": false,
-    "productCategory": [
-      "LoRa32",
-      "Meshtastic",
-      "Meshcore"
     ]
   }
 ];
