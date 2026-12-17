@@ -72,7 +72,7 @@ The DC interface is the solar panel input port, which uses an XT30 connector and
 ## [Firmware](https://wiki.heltec.org/docs/devices/open-source-hardware/nrf52840-series/mesh-tower-v2/Usage)
 
 ### Pre-installed Firmware
-The Meshtower comes pre-installed with [Meshtastic firmware](https://resource.heltec.cn/download/MeshTower_V1.1/firmware-heltec-mesh-tower-2.7.21.efd2613(1).uf2v).<br />
+The Meshtower comes pre-installed with [Meshtastic firmware](https://resource.heltec.cn/download/MeshTower-V2/firmware/meshtastic).<br />
 The default password is: **123456**.<br />
 For instructions on how to use Meshtastic, please refer to [Meshtastic official documentation.](https://meshtastic.org/docs/introduction/)
 
@@ -84,8 +84,8 @@ If the serial port cannot be detected, the device may have entered low-power mod
 
 ### Firmware Installation and Update
 
-You can install or update the [firmware](https://resource.heltec.cn/download/MeshTower_V1.1/firmware-heltec-mesh-tower-2.7.21.efd2613(1).uf2) via the USB-C port.<br />
-- Meshtastic Firmware: https://resource.heltec.cn/download/MeshTower_V1.1/firmware-heltec-mesh-tower-2.7.21.efd2613(1).uf2
+You can install or update the [firmware](https://resource.heltec.cn/download/MeshTower-V2/firmware/meshtastic) via the USB-C port.<br />
+- Meshtastic Firmware: https://resource.heltec.cn/download/MeshTower-V2/firmware/meshtastic
 
 :::warning
 The USB-C cable or port must support **USB 2.0**. If your device only supports **USB 1.x**, you may need a suitable adapter.

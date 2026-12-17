@@ -45,5 +45,8 @@ HT-HC01 is a Wi-Fi HaLow module with excellent RF performance, which operates in
 - [Resource Station](https://resource.heltec.cn/download/HT-HC01)
 - [MorseMicro Official SDK](https://github.com/MorseMicro)
 - [MorseMicro Wi-Fi HaLow](https://github.com/MorseMicro)
+- [HC01 BCF](https://resource.heltec.cn/download/HT-HC01/BCF/driver_1_15_3/bcf_HC01.bin)
+- [HC01_V2 3.3V BCF](https://resource.heltec.cn/download/HT-HC01_V2/BCF/driver_1_15_3/3.3V)
+- [HC01_V2 5V BCF](https://resource.heltec.cn/download/HT-HC01_V2/BCF/driver_1_15_3/5V)
 
 For further design documentation for the module, please contact us at **support@heltec.cn**.

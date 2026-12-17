@@ -15,7 +15,9 @@ title: Quick Start
    ![](img/quick_start/11.png)
 
 ## Main Settings
-![](img/quick_start/02.png)
+
+<img src={require('./img/quick_start/02.png').default} style={{width: '600px'}} />
+
 
  - **Switch Region**: Choose the frequency bands and channels you need.
  - **Gateway Mode**: Gateway protocol mode, the default is LoRaWAN; To use MQTT, refer to this link-[MQTT Enble](/docs/devices/lora-gateway/ht-m7603/mqtt)
@@ -29,8 +31,7 @@ You can connect via Ethernet or WiFi:
 + **Via Ethernet**: insert the cable directly into the interface, after a successful connection, the device LED will change from blue to green.
 + **Via WiFi**: Click the "Status "option at the top left, click "WiFi". Select the WiFi you want to connect to in "WIFI list", enter password of this WiFi, click "connect". It usually takes 10-30 seconds for the HT-M7603 to connect to the WiFi, and the device LED.
 
- ![](img/quick_start/03.jpg)
-
+<img src={require('./img/quick_start/03.jpg').default} style={{width: '600px'}} />
 
 ## Common Problems and Solutions
 

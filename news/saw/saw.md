@@ -10,6 +10,18 @@ productCategory: ["LoRa32"]
 
 >The **WiFi LoRa 32 V4.3 R2 and R8** are available in two hardware configurations: with or without a SAW filter. This allows users to choose the configuration that best suits their application requirements.
 
+<iframe
+  width="100%"
+  height="400"
+  src=" https://www.youtube.com/embed/85ZEZxbB9jg"
+  title="Heltec Capsule Sensor V3. A Portable LoRa/LoRaWAN Node device compatible with Meshtastic"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+  allowfullscreen
+></iframe>
+
+
+
 ## What is a SAW Filter?
 
 A **Surface Acoustic Wave** (SAW) filter is a passive RF component that uses acoustic waves to select signals within a specific frequency range while attenuating unwanted frequencies.
@@ -23,7 +35,7 @@ In simple terms, a SAW filter acts as a frequency selector for RF signals:
 - **Reduces RF Interference:** Helps minimize the impact of out-of-band interference on the receiver chain.
 
 
-
+---
 
 ## Main Components of a SAW Filter
 
