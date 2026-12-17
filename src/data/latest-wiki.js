@@ -1,9 +1,9 @@
-// Auto-generated Wiki data - Last updated: 2026-12-16T06:32:09.528Z
+// Auto-generated Wiki data - Last updated: 2026-12-17T02:57:15.322Z
 export const latestWikiData = [
   {
     "id": 13,
-    "title": "From LoRa Nodes to a Live Map: A Volunteer Firefighter’s Network-Building Story",
-    "description": "Today, we’d like to share the story of a user in France who has been building a mesh network. Olivier Parriaux uses Heltec devices to set up LoRa nodes in the mountains. ",
+    "title": "From LoRa Nodes to a Live Map: A Volunteer Firefighter's Network-Building Story",
+    "description": "Today, we'd like to share the story of a user in France who has been building a mesh network. Olivier Parriaux uses Heltec devices to set up LoRa nodes in the mountains. ",
     "category": "news",
     "date": "2026-12-16",
     "image": "/news-assets/from-lora-nodes-to-a-live-map-a-volunteer-firefighter-s-network-building-story/from-lora-nodes-to-a-live-map-a-volunteer-firefighter-s-network-building-story/01.jpg",
