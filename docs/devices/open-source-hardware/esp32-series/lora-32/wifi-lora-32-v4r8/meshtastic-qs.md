@@ -247,11 +247,11 @@ A short tap opens Programming Mode. Hold the Bluetooth icon to return to MUI, th
 
 :::
 
-### BaseUI to MUI {/* #baseui-to-mui */}
+### BaseUI to MUI 
 
 Press **USER** to reach **System**, then hold it for about 2 seconds. Select **Reboot/Shutdown → Switch to MUI → Yes**. The device restarts and disconnects from the app.
 
-### Button guide {/* #button-operations */}
+### Button guide 
 
 <figure style={{margin: '18px auto 24px'}}>
   <div style={{display: 'flex', flexWrap: 'wrap', gap: '16px', alignItems: 'center', justifyContent: 'center'}}>
@@ -272,7 +272,7 @@ In **MUI**, use the [touchscreen for navigation](/docs/devices/open-source-hardw
 ---
 
 
-## 4. Connect the Meshtastic App via Bluetooth {/* #pair-your-phone */}
+## 4. Connect the Meshtastic App via Bluetooth 
 
 [Switch to BaseUI](#mui-to-baseui), enable Bluetooth on your phone, and open **Connect** in the [Meshtastic app](https://meshtastic.org/downloads/). Allow Bluetooth or nearby device access when prompted.
 
@@ -288,7 +288,7 @@ In **MUI**, use the [touchscreen for navigation](/docs/devices/open-source-hardw
 
 Enter the **six-digit PIN** shown on the radio. Wait for the app to sync, then check the radio name and region.
 
-## 5. Adjust the Buzzer Volume {/* #buzzer-volume-settings */}
+## 5. Adjust the Buzzer Volume
 
 To turn alerts on or off, use **Settings → Message Alert Buzzer** in MUI. To change the volume, power off the kit, unplug USB, and remove the four screws on the rear cover.
 
@@ -310,11 +310,11 @@ Refit the cover, power on the kit, and test the volume with an incoming message.
 
 ---
 
-## 6. Configure Environmental Sensors (Optional) {/* #sensor-setting */}
+## 6. Configure Environmental Sensors (Optional) 
 
 If your sensor is already installed, go straight to [Enable telemetry](#enable-telemetry).
 
-### Install the sensor {/* #install-sensor */}
+### Install the sensor 
 
 Power off the device, disconnect USB, and remove the rear cover. Align the module with its socket and press gently into place.
 
@@ -325,7 +325,7 @@ Power off the device, disconnect USB, and remove the rear cover. Align the modul
   <figcaption style={{marginTop: '8px', textAlign: 'center', fontSize: '0.9em', color: 'var(--ifm-color-emphasis-700)'}}>Check the orientation before pressing the module in. Refit the cover before powering on.</figcaption>
 </figure>
 
-### Enable telemetry {/* #enable-telemetry */}
+### Enable telemetry 
 
 [Connect the app in BaseUI](#pair-your-phone). Open **Settings → Telemetry**. In some versions, look under **Module Configuration**. Enable **Environment Metrics** and **Show on device screen**, then tap **Save**. The display option may also be called **Environment Screen**.
 
@@ -340,7 +340,7 @@ Power off the device, disconnect USB, and remove the rear cover. Align the modul
   </figure>
 </div>
 
-### Check the readings {/* #sensor-readings */}
+### Check the readings 
 
 In the app, open **Nodes** and select your radio. On the device, press **USER** in BaseUI until the environment screen appears.
 
@@ -357,8 +357,7 @@ In the app, open **Nodes** and select your radio. On the device, press **USER** 
 
 ---
 
-## 7. Download Offline Maps (Optional) {/* #download-offline-map */}
-
+## 7. Download Offline Maps (Optional) 
 <span id="prepare-card"></span>
 
 Use an **exFAT** microSD card with a **Master Boot Record (MBR)** partition table. MUI also supports FAT32. Back up your files before formatting.
