@@ -1,7 +1,37 @@
 
 // Browse by data - organized by categories
 export const browseByData = [
-   {
+  {
+    key: "open_source_devices",
+    image: "open_source_devices",
+    title: "Open Source Devices",
+    moreLink: "/docs/devices/open-source-hardware/",
+    docList: [
+       {
+        path: "/docs/devices/open-source-hardware/esp32-series/",
+        image: "img/main-img/v4.png",
+        title: "Heltec ESP32 Series",
+      },
+      {
+        path: "/docs/devices/open-source-hardware/nrf52840-series/",
+        image: "img/main-img/meshpocketv2.png",
+        title: "Heltec nRF52840 Series",
+      },
+      {
+        path: "/docs/devices/open-source-hardware/radio_core_series/",
+        image: "img/main-img/post.png",
+        title: "RadioCore Series",
+      },
+      {
+        path: "/docs/devices/open-source-hardware/cubecell-series/",
+        image: "img/main-img/cubecell_family.jpg",
+        title: "Heltec CubeCell Series",
+      },
+      
+    
+    ],
+  }, 
+  {
     key: "lorawan",
     image: "lorawan",
     title: "LoRaWAN Appliaction",
@@ -31,36 +61,7 @@ export const browseByData = [
       },
     ],
   },
-  {
-    key: "open_source_devices",
-    image: "open_source_devices",
-    title: "Open Source Devices",
-    moreLink: "/docs/devices/open-source-hardware/",
-    docList: [
-       {
-        path: "/docs/devices/open-source-hardware/esp32-series/",
-        image: "img/main-img/v4.png",
-        title: "Heltec ESP32 Series",
-      },
-      {
-        path: "/docs/devices/open-source-hardware/nrf52840-series/",
-        image: "img/main-img/meshpocket.jpg",
-        title: "Heltec nRF52840 Series",
-      },
-      {
-        path: "/docs/devices/open-source-hardware/radio_core_series/",
-        image: "img/main-img/post.png",
-        title: "RadioCore Series",
-      },
-      {
-        path: "/docs/devices/open-source-hardware/cubecell-series/",
-        image: "img/main-img/cubecell_family.jpg",
-        title: "Heltec CubeCell Series",
-      },
-      
-    
-    ],
-  },
+  
   {
     key: "wifi_halow",
     image: "wifi_halow",
