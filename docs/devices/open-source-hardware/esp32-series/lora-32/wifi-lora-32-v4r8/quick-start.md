@@ -40,7 +40,7 @@ Do not use damaged batteries or batteries with damaged insulating wraps.
 
 :::
 
----
+
 
 ## 2. Charging
 
@@ -64,7 +64,6 @@ Once the device is powered on, proceed with the initial configuration if you are
 
 
 
----
 
 ## 4. Initial Setup
 
@@ -81,7 +80,7 @@ The Meshtastic app cannot connect over Bluetooth while MUI is active. To use the
 2. Enter a **Short Name** (e.g., `A1`) and a **Long Name** (e.g., `Camp A`). Give each device a distinct name.
 3. Tap **OK** to save your settings and wait for the home screen to appear.
 
-<img src={require('./img/qs/v2-mui-setup.png').default} alt="Example MUI setup with US selected, A1 as the short name, and Camp A as the long name" style={{width: '300px', maxWidth: '100%', display: 'block', margin: '16px auto'}} />
+<img src={require('./img/qs/v2-mui-setup.png').default} alt="Example MUI setup with US selected, A1 as the short name, and Camp A as the long name" style={{width: '250px', maxWidth: '100%', display: 'block', margin: '16px auto'}} />
 
 *The illustration uses the US region as an example. Select the appropriate LoRa region for your location. For reference, see [Frequency Plans and Regulations by Country/Region](https://wiki.heltec.org/docs/devices/general-docs/lorawan-instructions/lorawan_frequency_plans_by_country).*
 
@@ -100,7 +99,7 @@ For your first test, place two devices within range of each other and make sure 
 2. On the first device, tap the text field, type `Hello`, and press **Enter** on the on-screen keyboard to send it.
 3. When `Hello` appears on the second device, reply with `Hi!` and confirm that the first device receives it.
 
-<img src={require('./img/qs/v2-mui-channel.png').default} alt="The two-person icon opens Group Channels. The conversation shows Hello on the right and Hi! on the left." style={{width: '600px', maxWidth: '100%', display: 'block', margin: '16px auto'}} />
+<img src={require('./img/qs/v2-mui-channel.png').default} alt="The two-person icon opens Group Channels. The conversation shows Hello on the right and Hi! on the left." style={{width: '500px', maxWidth: '100%', display: 'block', margin: '16px auto'}} />
 
 If no message arrives, check that the **channel name** and **channel key** match on both devices.
 
@@ -115,7 +114,7 @@ Anyone on the default public channel can read your messages. Do not share person
 1. Tap **Nodes** (the radio icon), then **press and hold** the recipient’s name to open a chat.
 2. Type your message and press **Enter** to send it.
 
-<img src={require('./img/qs/v2-mui-direct.png').default} alt="The Nodes list highlights Camp B. Pressing and holding that entry opens a direct chat with Camp B." style={{width: '600px', maxWidth: '100%', display: 'block', margin: '16px auto'}} />
+<img src={require('./img/qs/v2-mui-direct.png').default} alt="The Nodes list highlights Camp B. Pressing and holding that entry opens a direct chat with Camp B." style={{width: '500px', maxWidth: '100%', display: 'block', margin: '16px auto'}} />
 
 If the recipient is missing, check that their device is on and within range, then wait for it to appear.
 
@@ -125,17 +124,11 @@ To read new messages or reopen a conversation, tap **Chats** (the speech bubbles
 
 ## 6. Install the SD Card (Optional)
 
-A microSD (TF) card is required for offline maps but is optional for basic Meshtastic communication.
+The device supports a microSD (TF) card for additional storage. When using Meshtastic or MeshCore, a microSD card formatted with the **exFAT** file system is required for offline maps. With custom firmware, the card can also be used for data logging, file storage, or other application-specific purposes.
 
-1. Format the SD card. Ensure that the SD card uses the **exFAT** file system.
+If you do not need these features, you can skip this section.
 
-- Windows: Right-click the SD card drive in File Explorer, select Format, choose **exFAT**, and click Start.
-- macOS: Open Disk Utility, select the SD card, click Erase, choose **exFAT** as the format and Master Boot Record as the scheme, then click Erase.
-
-
-2. Install the SD card. Power off the device and insert the SD card in the correct orientation, as shown below.
-
-
+To install the microSD card, power off the device and insert the card in the correct orientation, as shown below.
 
 ![](img/qs/sd.jpg)
 
@@ -145,41 +138,31 @@ Back up any important data before formatting the SD card and ensure it is correc
 
 :::
 
-For detailed instructions on downloading and configuring offline maps, refer to [Download Offline Maps](#8-download-offline-maps-optional).
+
 
 ---
 
-## 7. Flash Firmware (Optional)
 
-The device comes pre-installed with Meshtastic firmware, so firmware flashing is not required for first-time use.
+## 7. Firmware Flashing (Optional)
 
-If you need to update the Meshtastic firmware or switch to another supported firmware, we recommend using the **ESP32 Flash Download Tool**.
+The device comes pre-flashed with Meshtastic firmware, so no firmware flashing is required for first-time use.
 
-For detailed firmware flashing instructions, refer to: **[Firmware Flashing Guide](/docs/devices/open-source-hardware/esp32-series/esp32-quick-start?esp32=ff)**
-  - [Meshtastic Firmware](https://resource.heltec.cn/download/WiFi_LoRa_32_Expansion_Kit-V2/firmware/Meshtastic)
-  - [MeshCore Firmware](https://resource.heltec.cn/download/WiFi_LoRa_32_Expansion_Kit-V2/firmware/MeshCore)
+If you need to update the firmware or switch to another supported firmware, we recommend the following flashing methods.
 
-:::warning
 
-Make sure the firmware is compatible with your specific device model and hardware version before flashing.
+For Meshtastic, F&T and MeshCore, we recommend using their respective Web Flashers to install or update the firmware directly from your browser.
 
-Firmware flashing, particularly when erasing the flash memory, may remove existing device settings and stored data.
+- [Meshtastic Web Flasher](https://flasher.meshtastic.org/)
+- [MeshCore Web Flasher](https://flasher.meshcore.io/)
+- [F&T Web Flasher](https://devremote.heltec.org/)
 
-:::
+### Other Firmware
 
-## 8. Download Offline Maps (Optional)
+For other compatible firmware, including custom firmware, we recommend using the **ESP32 Flash Download Tool** to flash firmware files downloaded to your computer.
 
-The device supports offline maps when running compatible firmware. Once the required map files have been downloaded and stored on the SD card, maps can be accessed without an Internet connection.
+For detailed instructions, refer to the [**Firmware Flashing Guide**](/docs/devices/open-source-hardware/esp32-series/esp32-quick-start?esp32=ff).
 
-Different firmware may require different map formats, directory structures, and configuration procedures.
-
-Follow the corresponding guide according to the firmware installed on your device:
-
-- **[Meshtastic](/docs/devices/open-source-hardware/esp32-series/lora-32/wifi-lora-32-v4r8/meshtastic-qs#download-offline-map)**
-- **[MeshCore](/docs/devices/open-source-hardware/esp32-series/lora-32/wifi-lora-32-v4r8/ft_qs#download-offline-map)**
-- **[F&T](/docs/devices/open-source-hardware/esp32-series/lora-32/wifi-lora-32-v4r8/ft_qs#download-offline-map)**
-
-## 9. Next Steps
+## 8. Next Steps
 
 Once you have completed the basic setup, refer to the following guides based on your firmware and usage requirements.
 

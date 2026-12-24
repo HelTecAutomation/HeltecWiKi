@@ -23,11 +23,6 @@ Before getting started, prepare the following hardware and software.
 ## 2. Install the Development Environment
 
 
-The Arduino development environment for Heltec ESP32 boards consists of two components:
-- **Heltec ESP32 Development Framework----[WiFi_Kit_series](https://github.com/Heltec-Aaron-Lee/WiFi_Kit_series)**
-- **Heltec Extended Example Library----[Heltec_ESP32](https://github.com/HelTecAutomation/Heltec_ESP32)**
-
-
 Follow the **[ESP32 Quick Start Guide](https://wiki.heltec.org/docs/devices/open-source-hardware/esp32-series/esp32-quick-start)** to install the development framework and library. The guide covers installation through Arduino IDE, Git, and local files.
 
 :::tip

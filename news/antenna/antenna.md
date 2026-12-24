@@ -264,7 +264,7 @@ The following table introduces several common antenna types and provides example
         A thin, lightweight antenna made from a flexible printed circuit, typically connected through an **IPEX connector** and installed inside the device enclosure.
       </td>
       <td style={{verticalAlign: 'middle', padding: '12px', borderTop: '1px solid var(--ifm-color-emphasis-300)'}}>
-        e.g., **[Tracker V2 (2.4 GHz Wi-Fi)](https://heltec.org/project/wireless-tracker-v2)** and **[MeshPocket V2 (LoRa)](https://heltec.org/project/meshpocket-v2)**.
+        e.g., **[MeshPocket V2 (LoRa)](https://heltec.org/project/meshpocket-v2)**.
       </td>
     </tr>
     <tr>

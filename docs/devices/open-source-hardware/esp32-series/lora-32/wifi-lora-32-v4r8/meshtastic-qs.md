@@ -67,7 +67,7 @@ Once flashing is complete, press the **RST** button to restart the device.
 
 The device will enter the Meshtastic initial configuration screen. Follow the instructions in **Section 2** to complete the setup.
 
----
+
 
 ### If Web Flashing Fails 
 
@@ -161,48 +161,54 @@ For detailed instructions on installing the required software, downloading the f
 
 ## 2. Use the Touchscreen (MUI) 
 
-**Meshtastic UI (MUI)** is the touchscreen interface. Use it to send messages and view maps directly on the device. To connect a phone, [switch to BaseUI](#mui-to-baseui).
+**Meshtastic UI (MUI)** is a touchscreen interface that allows you to send and receive messages, view maps, and configure device settings directly on the device.
+
+Compared with BaseUI, MUI consumes more power and may reduce battery life. Bluetooth connectivity is unavailable in MUI mode. To connect to the Meshtastic App via Bluetooth, [switch to BaseUI](#mui-to-baseui).
 
 ### Initial setup 
+
+After flashing the Meshtastic firmware, the device automatically displays the initial setup screen on first startup.
 
 Select the [region for your location](https://meshtastic.org/docs/configuration/region-by-country/), enter a **Short Name** and a **Long Name**, then tap **OK**. Give each radio a different name.
 
 <figure style={{margin: '18px auto 24px'}}>
   <div style={{display: 'flex', flexWrap: 'wrap', gap: '16px', alignItems: 'center', justifyContent: 'center'}}>
-    <img src={require('./img/meshtastic-v2/mui-setup.png').default} alt="Illustration of the initial setup screen with US selected and the example names A1 and Camp A." loading="lazy" style={{width: '275px', maxWidth: '100%', height: 'auto', display: 'block'}} />
+    <img src={require('./img/meshtastic-v2/mui-setup.png').default} alt="Illustration of the initial setup screen with US selected and the example names A1 and Camp A." loading="lazy" style={{width: '250px', maxWidth: '100%', height: 'auto', display: 'block'}} />
   </div>
   <figcaption style={{marginTop: '8px', textAlign: 'center', fontSize: '0.9em', color: 'var(--ifm-color-emphasis-700)'}}>Setup illustration. Replace US with your region and use your own device names.</figcaption>
 </figure>
 
-### Send your first message
+### Send Your First Message
 
-For your first test, use two nearby devices with matching **Region**, **Modem Preset**, and **Frequency Slot**.
+Before sending your first message, make sure both devices are powered on, within communication range, and configured with the same **Region**, **Modem Preset**, and **Frequency Slot**.
 
-**Channel message.** Open **Group Channels** on both devices and select the same public channel. Send `Hello` with **Enter** and reply from the second device.
+#### Send a Channel Message
 
-<figure style={{margin: '18px auto 24px'}}>
-  <div style={{display: 'flex', flexWrap: 'wrap', gap: '16px', alignItems: 'center', justifyContent: 'center'}}>
-    <img src={require('./img/meshtastic-v2/mui-channel.png').default} alt="Illustration of Group Channels and a test conversation with Hello and Hi." loading="lazy" style={{width: '560px', maxWidth: '100%', height: 'auto', display: 'block'}} />
-  </div>
-  <figcaption style={{marginTop: '8px', textAlign: 'center', fontSize: '0.9em', color: 'var(--ifm-color-emphasis-700)'}}>Channel illustration. A reply on the left confirms two-way communication.</figcaption>
-</figure>
+1. On both devices, tap **Group Channels** (the two-person icon) and select the default public channel.
+2. On the first device, tap the text field, type `Hello`, and press **Enter** on the on-screen keyboard to send the message.
+3. Once the second device receives `Hello`, reply with `Hi!` and verify that the first device receives the reply.
 
-:::warning[Public channel]
+<img src={require('./img/meshtastic-v2/mui-channel.png').default} style={{width: '500px', maxWidth: '100%', display: 'block', margin: '16px auto'}} />
 
-Anyone on the default public channel can read your messages. Keep personal information private.
+If the message is not received, make sure both devices are configured with the same **Channel Name** and **Channel Key**.
+
+:::warning[Public Channel]
+
+Anyone on the default public channel can read your messages. Do not share personal or sensitive information.
 
 :::
 
-**Direct message.** Open **Nodes**, press and hold the recipient’s name, then type your message and press **Enter**.
+#### Send a Direct Message
 
-<figure style={{margin: '18px auto 24px'}}>
-  <div style={{display: 'flex', flexWrap: 'wrap', gap: '16px', alignItems: 'center', justifyContent: 'center'}}>
-    <img src={require('./img/meshtastic-v2/mui-direct.png').default} alt="Illustration of the Nodes list and a direct conversation with Camp B." loading="lazy" style={{width: '560px', maxWidth: '100%', height: 'auto', display: 'block'}} />
-  </div>
-  <figcaption style={{marginTop: '8px', textAlign: 'center', fontSize: '0.9em', color: 'var(--ifm-color-emphasis-700)'}}>Direct chat illustration. Hold a name to start a chat. Tap it to see node details.</figcaption>
-</figure>
+1. Tap **Nodes** (the radio icon) to view the list of discovered nodes.
+2. Press and hold the recipient's name to open a direct chat.
+3. Tap the text field, enter your message, and press **Enter** to send it.
 
-Open **Chats** to read replies. Orange highlights indicate unread conversations.
+<img src={require('./img/meshtastic-v2/mui-direct.png').default} style={{width: '500px', maxWidth: '100%', display: 'block', margin: '16px auto'}} />
+
+If the recipient does not appear in the node list, make sure their device is powered on and within communication range. Allow some time for node discovery.
+
+To view received messages or reopen an existing conversation, tap **Chats** (the speech bubble icon). Unread conversations are highlighted in orange.
 
 <span id="touch-interaction"></span>
 
@@ -253,12 +259,6 @@ Press **USER** to reach **System**, then hold it for about 2 seconds. Select **R
 
 ### Button guide 
 
-<figure style={{margin: '18px auto 24px'}}>
-  <div style={{display: 'flex', flexWrap: 'wrap', gap: '16px', alignItems: 'center', justifyContent: 'center'}}>
-    <img src={require('./img/meshtastic-v2/kit-controls.png').default} alt="V2 hardware diagram. USER is marked 3, RST is marked 5, and USB-C is marked 7." loading="lazy" style={{width: '490px', maxWidth: '100%', height: 'auto', display: 'block'}} />
-  </div>
-  <figcaption style={{marginTop: '8px', textAlign: 'center', fontSize: '0.9em', color: 'var(--ifm-color-emphasis-700)'}}>The numbers below match the labels on the V2 diagram.</figcaption>
-</figure>
 
 In **MUI**, use the [touchscreen for navigation](/docs/devices/open-source-hardware/esp32-series/lora-32/wifi-lora-32-v4r8/meshtastic-qs#touchscreen-shortcuts). In **BaseUI**, tapping the screen acts like pressing **USER**.
 
@@ -287,6 +287,8 @@ In **MUI**, use the [touchscreen for navigation](/docs/devices/open-source-hardw
 </figure>
 
 Enter the **six-digit PIN** shown on the radio. Wait for the app to sync, then check the radio name and region.
+
+---
 
 ## 5. Adjust the Buzzer Volume
 
