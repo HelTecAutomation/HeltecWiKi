@@ -208,7 +208,9 @@ Anyone on the default public channel can read your messages. Do not share person
 
 If the recipient does not appear in the node list, make sure their device is powered on and within communication range. Allow some time for node discovery.
 
-To view received messages or reopen an existing conversation, tap **Chats** (the speech bubble icon). Unread conversations are highlighted in orange.
+:::tip
+When sending a direct message to a node for the first time, both devices may need some time to exchange public keys. If the first message is not delivered, we recommend sending it again.
+:::
 
 <span id="touch-interaction"></span>
 

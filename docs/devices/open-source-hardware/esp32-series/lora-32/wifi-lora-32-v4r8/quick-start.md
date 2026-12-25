@@ -114,11 +114,15 @@ Anyone on the default public channel can read your messages. Do not share person
 1. Tap **Nodes** (the radio icon), then **press and hold** the recipient’s name to open a chat.
 2. Type your message and press **Enter** to send it.
 
+
 <img src={require('./img/qs/v2-mui-direct.png').default} alt="The Nodes list highlights Camp B. Pressing and holding that entry opens a direct chat with Camp B." style={{width: '500px', maxWidth: '100%', display: 'block', margin: '16px auto'}} />
 
 If the recipient is missing, check that their device is on and within range, then wait for it to appear.
 
-To read new messages or reopen a conversation, tap **Chats** (the speech bubbles). Unread chats are highlighted in orange.
+:::tip
+When sending a direct message to a node for the first time, both devices may need some time to exchange public keys. If the first message is not delivered, we recommend sending it again.
+:::
+
 
 ---
 

@@ -17,15 +17,6 @@ Since 2014, Heltec Automation has been a trusted PaaS provider dedicated to deli
 
 ![Overview](/img/main-img/3.png)
 
-## Product Usage Guide
-
-
-
-```mdx-code-block
-import DocCardList from '@theme/DocCardList';
-
-<DocCardList />
-```
 
 
 
@@ -38,7 +29,7 @@ Building a LoRaWAN system aims to utilize Heltec [LoRa devices](/docs/intro#lora
 
 ![Overview](/img/main-img/4.png)
 
-In a complete LoRaWAN communication process, a server is essential. A LoRaWAN server typically consists of two parts: the Network Server (NS) and the Application Server (AS). The NS is responsible for tasks such as node joining, acknowledgments, identity verification, and communication authentication. Today, there are many excellent LoRaWAN servers available. For example, Heltec provides SnapEmu, and detailed operation instructions can be found on its [platform](/docs/platform/snapemu/).
+In a complete LoRaWAN communication process, a server is essential. A LoRaWAN server typically consists of two parts: the Network Server (NS) and the Application Server (AS). The NS is responsible for tasks such as node joining, acknowledgments, identity verification, and communication authentication. Today, there are many excellent LoRaWAN servers available. Heltec has developed its own LoRaWAN Network Server (NS) platform, [**SnapEmu**](/docs/platform/snapemu/).
 
 
 
@@ -107,18 +98,9 @@ In a complete LoRaWAN communication process, a server is essential. A LoRaWAN se
 | [Mesh Node T1](/docs/devices/open-source-hardware/nrf52840-series/mesh-node-t1/)  | A low-power LoRa terminal with integrated GNSS, 9-axis IMU, and IP65 protection|
 | [MeshPocket V2](/docs/devices/open-source-hardware/nrf52840-series/meshpocket-v2/)    | A multifunctional power bank integrating LoRa mesh communication, GNSS, and wireless charging |
 
-## WiFi HaLow Series
 
-| WiFi HaLow                                                                | Feature                                  |
-| -------------------------------------------------------------------------------- | ---------------------------------------- |
-| [HC32 Wi-Fi HaLow Camera](/docs/devices/wifi-halow/ht-hc32/)                  | Dev board with ESP32-S3 + WiFi HaLow module and built-in camera |
-| [Raspberry Pi Wi-Fi HaLow Camera HAT](/docs/devices/wifi-halow/ht-hr01/)       | Pi HAT with Wi-Fi HaLow module and 5MP camera |
-| [Wi-Fi HaLow Dongle 802.11ah](/docs/devices/wifi-halow/ht-hd01/)               | Long-range communicator, can replace Ethernet cables |
-| [HT-H7608 Wi-FI HaLow Router](/docs/devices/wifi-halow/ht-h7608/)              | an innovative WiFi HaLow gateway |
-| [Wi-FI HaLow Module](/docs/devices/wifi-halow/ht-hc01/)                        | A Wi-Fi HaLow module with excellent RF performance |
-| [HC33 Wi-Fi HaLow Camera](/docs/devices/wifi-halow/ht-hc33/)                  | Dev board with ESP32-S3 + WiFi HaLow module and built-in camera |
 
-## RadioCore Series
+### RadioCore Series
 
 | RadioCore                                                               | Feature                                  |
 | -------------------------------------------------------------------------------- | ---------------------------------------- |
@@ -145,9 +127,27 @@ In a complete LoRaWAN communication process, a server is essential. A LoRaWAN se
 | [CubeCell Dev-Board Plus (HTCC-AB02)](/docs/devices/open-source-hardware/cubecell-series/htcc_ab02/)     | Dev-Board based on ASR605x (ASR6501, ASR6502) |
 | [CubeCell GPS-6502 (HTCC-AB02S)](/docs/devices/open-source-hardware/cubecell-series/htcc_ab02s/)         | Dev board with AIR530Z GPS module        |
 
+## WiFi HaLow Series
+
+| WiFi HaLow                                                                | Feature                                  |
+| -------------------------------------------------------------------------------- | ---------------------------------------- |
+| [HC32 Wi-Fi HaLow Camera](/docs/devices/wifi-halow/ht-hc32/)                  | Dev board with ESP32-S3 + WiFi HaLow module and built-in camera |
+| [Raspberry Pi Wi-Fi HaLow Camera HAT](/docs/devices/wifi-halow/ht-hr01/)       | Pi HAT with Wi-Fi HaLow module and 5MP camera |
+| [Wi-Fi HaLow Dongle 802.11ah](/docs/devices/wifi-halow/ht-hd01/)               | Long-range communicator, can replace Ethernet cables |
+| [HT-H7608 Wi-FI HaLow Router](/docs/devices/wifi-halow/ht-h7608/)              | an innovative WiFi HaLow gateway |
+| [Wi-FI HaLow Module](/docs/devices/wifi-halow/ht-hc01/)                        | A Wi-Fi HaLow module with excellent RF performance |
+| [HC33 Wi-Fi HaLow Camera](/docs/devices/wifi-halow/ht-hc33/)                  | Dev board with ESP32-S3 + WiFi HaLow module and built-in camera |
 
 
 
+## Product Usage Guide
 
+
+
+```mdx-code-block
+import DocCardList from '@theme/DocCardList';
+
+<DocCardList />
+```
 
 

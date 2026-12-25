@@ -14,7 +14,7 @@ export const browseByData = [
       },
       {
         path: "/docs/devices/open-source-hardware/nrf52840-series/",
-        image: "img/main-img/meshpocketv2.png",
+        image: "img/main-img/nrf.png",
         title: "Heltec nRF52840 Series",
       },
       {
@@ -23,9 +23,9 @@ export const browseByData = [
         title: "RadioCore Series",
       },
       {
-        path: "/docs/devices/open-source-hardware/cubecell-series/",
-        image: "img/main-img/cubecell_family.jpg",
-        title: "Heltec CubeCell Series",
+        path: "/docs/devices/wifi-halow/",
+        image: "img/main-img/wifi_halow.png",
+        title: "WiFi HaLow Series",
       },
       
     
