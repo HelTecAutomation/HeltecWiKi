@@ -1,129 +1,91 @@
 ---
-sidebar_position: 3
-title: BaseUI Interface Guide
+sidebar_position: 4
+sidebar_label: BaseUI Guide
+title: BaseUI Guide
+description: Use the PRG button on the WiFi LoRa 32 V4 to navigate the OLED display, reply to messages, and change radio settings.
 ---
+
+import styles from './meshtastic.module.css';
 
 
 >- After flashing the Meshtastic firmware, the device automatically restarts and enters the built-in **BaseUI** interface.
 >- BaseUI provides access to device status, messages, GPS information, LoRa settings, and system configuration. **Most device settings can be configured directly through BaseUI without connecting to the Meshtastic mobile app.** However, some advanced settings are only available through the Meshtastic app via Bluetooth.
 >- The following sections introduce the main BaseUI screens and their functions.
 
-**Button Operation:**
 
-On the WiFi LoRa 32 V4, use the **PRG** button to navigate through the BaseUI interface.
+## Button Operation
 
-### 1. Home Screen
+{/* V4 front view from https://heltec.org/project/wifi-lora-32-v4-r2 (product gallery, image 3). */}
+<img src={require('./img/meshtastic/v4-controls.png').default} alt="WiFi LoRa 32 V4 with PRG above the USB-C port, RST below it, and the LoRa antenna connector on the right" style={{display: 'block', width: '100%', maxWidth: '740px', margin: '1.25rem auto'}} />
 
-The Home Screen displays the number of online nodes and the device ID.
 
-### 2. Messages
+<div className={styles.tableWrap}>
 
-Displays recently received messages, allowing users to view incoming messages directly on the device.
+| Button | Action | Function |
+| --- | --- | --- |
+| **PRG** | Press once | Move to the next screen or menu item. |
+| **PRG** | Press and hold | Open the current menu or confirm a selection. |
+| **RST** | Press once | Restart the board. |
 
-Available options include:
+</div>
 
-- **Reply:** Select a predefined quick reply (e.g., "Hi" or "No"), or select the blank option to enter a custom message using the built-in keyboard.
-- **View Chats:** View messages in the current channel or switch to the all-messages view.
-- **Delete:** Delete all messages or delete the oldest message.
 
-### 3. Hops / Signal
 
-Displays hop count and signal information for nodes heard by the device.
+See the board layout to locate **PRG** and **RST**.
 
-- **Hops:** Indicates the number of relay hops between nodes.
-- **Signal:** Displays received signal information.
+## Main Screens
 
-### 4. Distance
+Press **PRG** to cycle through the screens. The available screens and menu options depend on the firmware version and device configuration.
 
-Displays the estimated distance between the device and other nodes based on their reported GPS positions.
+<div className={styles.tableWrap}>
 
-**Note:** The WiFi LoRa 32 V4 does not have a built-in GPS module. Distance information requires GPS position data from the device and other nodes.
+| Screen | Information displayed |
+| --- | --- |
+| <span id="1-home-screen">**Home**</span> | Device ID and number of online nodes. |
+| [**Messages**](#2-messages) | Recent messages and their senders. |
+| <span id="3-hops--signal">**Hops / Signal**</span> | Relay count and received signal strength. |
+| <span id="4-distance">**Distance**</span> | Estimated distance to other nodes when both positions are known. |
+| <span id="5-position">**Position**</span> | The board’s coordinates, if available. |
+| <span id="6-clock">**Clock**</span> | Local time after synchronization. |
+| [**LoRa Info**](#7-lora-info) | Device role, channel, and operating frequency. |
+| [**System**](#8-system) | Firmware version, uptime, available memory, and connection status. |
 
-### 5. Position
-
-Displays the device's GPS location when a valid GPS fix is available.
-
-**Note:** The WiFi LoRa 32 V4 does not include a built-in GPS module. Its PCB provides a reserved interface for connecting an external GPS module. GPS information is available only after a compatible GPS module is connected and obtains a valid GPS fix.
-
----
-
-### 6. Clock
-
-Displays the current time.
+</div>
 
 :::note
-The device synchronizes its time after connecting to the Meshtastic mobile app. Before synchronization, the displayed time may remain at `00:00`.
+The V4 has no built-in GNSS receiver. To obtain a position directly on the board, connect a compatible GNSS module and wait for a fix.
 :::
 
-### 7. LoRa Info
+## Reply to a Message {#2-messages}
 
-Displays the current LoRa configuration, including device role, channel information, and operating frequency.
+1. Press **PRG** until **Messages** appears.
+2. Press and hold **PRG** to open the menu, then select **Reply**.
+3. Press **PRG** to highlight a preset reply. Press and hold **PRG** to confirm.
 
-Available settings include:
+If the on-screen keyboard is available, select the blank entry to type a custom reply. Use **View Chats** to switch conversations or **Delete** to remove messages.
 
-| **Setting** | **Description** |
-|---|---|
-| Role | Configure the device role. |
-| Radio Preset | Select the LoRa modem preset. |
-| Frequency Slot | Configure the frequency slot. |
-| LoRa Region | Select the LoRa operating region. |
-| Transmit Enabled | Enable or disable wireless transmission. |
+## Change LoRa Settings {#7-lora-info}
 
-### 8. System
+On **LoRa Info**, press and hold **PRG** to open the menu.
 
-Displays system information, including heap memory, firmware version, device uptime (UP), and client connection status.
+<div className={styles.tableWrap}>
 
-Available settings include:
+| Setting | Function |
+| --- | --- |
+| **Role** | Choose how the device participates in the mesh. |
+| **Radio Preset** | Select the modem preset used by your group. |
+| **Frequency Slot** | Select the operating frequency within the regional band. |
+| **LoRa Region** | Select the [region for your location](https://meshtastic.org/docs/configuration/region-by-country/). |
+| **Transmit Enabled** | Enable or disable LoRa transmissions. |
 
-| **Setting** | **Description** |
-|---|---|
-| Sound | Configure notification sounds. |
-| Display | Configure display options. |
-| Bluetooth Toggle | Enable or disable Bluetooth. |
-| Reboot / Shutdown | Restart or shut down the device. |
+</div>
 
+## System Settings {#8-system}
 
-:::tip
-For more information on Meshtastic configuration, please refer to the official [Meshtastic Documentation](https://meshtastic.org/docs/getting-started/).
-:::
+On **System**, press and hold **PRG** to open the menu.
 
----
+- **Sound** and **Display** control notifications and screen behavior.
+- **Bluetooth Toggle** enables or disables Bluetooth. The board may restart after a change.
+- **Reboot / Shutdown** restarts the board or turns it off.
 
-
-
-## Connect to the Meshtastic App via Bluetooth
-
-### Install the Meshtastic App
-
-Download and install the Meshtastic App for your device platform:
-
-- [Android App](https://play.google.com/store/apps/details?id=com.geeksville.mesh&pli=1)
-- [Web Client](https://client.meshtastic.org/messages/broadcast/0)
-- [iOS/iPadOS/macOS App](https://apps.apple.com/us/app/meshtastic/id1586432531)
-
-**The following instructions use the Apple App as an example to demonstrate how to connect to the device via Bluetooth and complete the initial setup.**
-
-### Connect to the Device
-
-1. Open the Meshtastic App and find your device in the list of available Bluetooth devices.
-2. Tap the device name to connect.
-3. When prompted, enter the Bluetooth PIN displayed on the device.
-
-Once connected, the device will appear in the app, and the **Set Up Radio** option will become available.
-
-### Initial Setup
-
-1. Tap **Set Up Radio** to start the initial setup process.
-2. Tap **Get Started** to begin.
-3. **Select Region:** Select the region where the device will be operated. This setting determines the LoRa frequency band used by the device.
-4. **Select Modem Preset:** Choose a communication preset, such as **Long Fast**, to configure the device's LoRa communication parameters.
-5. **Set Device Name:** Enter a name for your device, or skip this step to use the default name.
-6. Follow the remaining on-screen instructions and tap **Finish** to complete the setup.
-
-**Note:** Meshtastic devices must use compatible LoRa settings and the same channel configuration, including the corresponding encryption key, to communicate with each other.
-
-### Additional Configuration
-
-After completing the initial setup, the device is ready for basic Meshtastic communication.
-
-For more configuration options, open the **Settings** page in the Meshtastic App. You can configure channels, device roles, Bluetooth, LoRa parameters, and other device settings.
+For channel settings and other options, [connect to the Meshtastic app or Web Client](./meshtastic_connect.md). For more information, see the official [BaseUI documentation](https://meshtastic.org/docs/configuration/device-uis/baseui/).

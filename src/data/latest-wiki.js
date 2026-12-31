@@ -1,4 +1,4 @@
-// Auto-generated Wiki data - Last updated: 2026-12-17T11:32:18.924Z
+// Auto-generated Wiki data - Last updated: 2026-12-31T10:06:46.022Z
 export const latestWikiData = [
   {
     "id": 4,

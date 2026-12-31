@@ -99,3 +99,28 @@ A SAW filter pad is now reserved in the RX chain. It is not populated by default
   - **915:** B39921B4344P810
 
 ![](img/frequently_asked_questions/5.png)
+
+---
+
+
+## SAW Filter Placement
+
+You can now order the WiFi LoRa 32 V4.3 **with or without a factory-installed SAW filter**.
+
+The V4.3 PCB has two SAW filter footprints in the receive path, one on each side of the low-noise amplifier (LNA).
+
+- **U10** is before the LNA input.
+- **U11** is after the LNA output.
+
+Heltec always installs the optional SAW filter at **U10** and leaves **U11** unpopulated.
+
+If you order the board without a SAW filter, you can install one yourself at either **U10** or **U11**, depending on your application.
+
+### Factory-Installed SAW Filter Models
+
+The table below lists the SAW filter model Heltec uses for each frequency band.
+
+| Frequency Band | SAW Filter Model | Package |
+| --- | --- | --- |
+| 868 MHz | YF868.5N1-B2 | SMD1411-5P |
+| 915 MHz | YFSAS915MV01UC1 | SMD1411-5P |

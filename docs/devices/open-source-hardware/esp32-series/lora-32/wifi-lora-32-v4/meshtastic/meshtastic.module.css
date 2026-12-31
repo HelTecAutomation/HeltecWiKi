@@ -1,0 +1,62 @@
+/* Scoped to the Markdown tables in these four guides. */
+.tableWrap {
+  --rule: #c9ddec;
+  --head: #d5e7f8;
+  --ink: #24476a;
+  margin: 1rem 0 1.25rem;
+  overflow-x: auto;
+}
+
+:global([data-theme='dark']) .tableWrap {
+  --rule: #40546a;
+  --head: #243f57;
+  --ink: #d9eafd;
+}
+
+.tableWrap table {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.tableWrap table tr {
+  border: 0;
+  background: transparent;
+}
+
+.tableWrap table th,
+.tableWrap table td {
+  padding: 0.75rem 0.95rem;
+  text-align: left;
+  vertical-align: middle;
+  border: 1px solid var(--rule);
+}
+
+.tableWrap table th {
+  color: var(--ink);
+  background: var(--head);
+}
+
+.tableWrap table th:first-child {
+  width: 29%;
+}
+
+.tableWrap table th:first-child:nth-last-child(3) {
+  width: auto;
+}
+
+@media (max-width: 600px) {
+  .tableWrap table {
+    font-size: 0.9rem;
+  }
+  .tableWrap table td,
+  .tableWrap table th {
+    padding: 0.55rem;
+  }
+  .tableWrap table th:first-child {
+    width: 33%;
+  }
+}
