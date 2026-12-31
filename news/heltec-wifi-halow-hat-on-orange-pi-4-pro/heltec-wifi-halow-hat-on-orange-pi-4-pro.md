@@ -3,9 +3,12 @@ title: "Running the Heltec HT-HC01P V2 Wi-Fi HaLow HAT on an Orange Pi 4 Pro"
 description: "An open-source installer that brings the Heltec HT-HC01P V2 Raspberry Pi HAT (Morse Micro MM6108) up on the Orange Pi 4 Pro and its Allwinner A733 chip."
 category: "Technical"
 author: "Lucian Hoofnagle"
-date: "2026-12-26"
+date: "2026-12-31"
+image: "img/01.jpg"
 productCategory: ["WiFiHaLow"]
 ---
+
+![Heltec HT-HC01P V2 HAT fitted on an Orange Pi 4 Pro, with its antenna attached](img/01.jpg)
 
 The Heltec HT-HC01P V2 HAT adds Wi-Fi HaLow (802.11ah) to a Raspberry Pi. This project makes it work on a different board, the **Orange Pi 4 Pro** with the **Allwinner A733** chip. One install script builds the Morse Micro driver on the board, sets up the pins, and installs the firmware and HaLow tools. The radio then shows up in Linux as a network interface called `halow0`.
 
@@ -30,6 +33,10 @@ I first got it running by hand and wrote down each step. The repository turns th
 | Orange Pi 4 Pro (Allwinner A733) | 1 | With its power supply and a microSD card |
 | [Heltec HT-HC01P V2 Raspberry Pi HAT](https://heltec.org/project/ht-hc01p-hat/) | 1 | MM6108 radio over SPI, 902–928 MHz |
 | Sub-GHz antenna for the HAT | 1 | Fit it before you power on |
+
+![Orange Pi 4 Pro above the Heltec HT-HC01P V2 HAT, before assembly](img/02.jpg)
+
+*The Orange Pi 4 Pro (top) and the HT-HC01P V2 HAT with its flat HaLow antenna. The black antenna on the left belongs to the Orange Pi's own Wi-Fi.*
 
 The installer has been tested on two systems:
 
@@ -94,6 +101,8 @@ FW Version: rel_mm6108_2_3_0_2026_Nov_08
 The driver is built with DKMS. On Armbian it is rebuilt when the kernel is updated. On Orange Pi's own image, run the installer again after a kernel update.
 
 ## Finished project showcase
+
+![Close-up of the HT-HC01P V2 HAT on the Orange Pi 4 Pro](img/03.jpg)
 
 On both images the driver loads, the firmware answers, and a HaLow access point starts by itself after a reboot. I confirmed that the radio transmits in the 920–924 MHz range.
 
